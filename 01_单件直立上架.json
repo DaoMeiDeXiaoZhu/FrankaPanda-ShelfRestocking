@@ -1,0 +1,111 @@
+{
+  "file": "01_单件直立上架.mp4",
+  "sha256": "40190500b19deffe967b986278b0eb5619302e29a5ce10177fd40709ff8d7d32",
+  "plan_id": 28,
+  "seed": 1174801829,
+  "upright": [
+    "脉动"
+  ],
+  "lying": [],
+  "prefilled": [],
+  "order": [
+    "脉动"
+  ],
+  "duration_s": 10.096,
+  "frames": 254,
+  "fps": 25,
+  "physics_steps": 5048,
+  "verified_replay": true,
+  "views": {
+    "left": "free",
+    "upper_right": "wrist_cam A",
+    "lower_right": "table overhead"
+  },
+  "events": [
+    {
+      "time_s": 0.0,
+      "sku": "脉动",
+      "phase": "approach"
+    },
+    {
+      "time_s": 0.736,
+      "sku": "脉动",
+      "phase": "descend"
+    },
+    {
+      "time_s": 1.84,
+      "sku": "脉动",
+      "phase": "close"
+    },
+    {
+      "time_s": 2.728,
+      "sku": "脉动",
+      "phase": "lift"
+    },
+    {
+      "time_s": 4.008,
+      "sku": "脉动",
+      "phase": "carry"
+    },
+    {
+      "time_s": 6.568,
+      "sku": "脉动",
+      "phase": "lower"
+    },
+    {
+      "time_s": 7.432,
+      "sku": "脉动",
+      "phase": "support"
+    },
+    {
+      "time_s": 7.864,
+      "sku": "脉动",
+      "phase": "release"
+    },
+    {
+      "time_s": 8.104,
+      "sku": "脉动",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 9.496,
+      "sku": "脉动",
+      "phase": "home"
+    }
+  ],
+  "result": {
+    "seed": 1174801829,
+    "order": [
+      2
+    ],
+    "prefilled": [],
+    "success": true,
+    "phase": "home",
+    "failure": null,
+    "items": [
+      {
+        "name": "drink_mizone",
+        "upright": true,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.197,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": null,
+          "clearance_mm": null
+        },
+        "support_N": 1.753,
+        "slot_error_mm": 0.205
+      }
+    ],
+    "peak_pad_N": 10.429,
+    "max_cmd_rad_s": 1.767,
+    "max_ik_mm": 0.497,
+    "duration_s": 10.096
+  }
+}

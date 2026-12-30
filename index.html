@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Franka Panda · 六商品超市补货</title>
+<style>
+*{box-sizing:border-box}body{background:#101920;color:#edf5fa;font:16px/1.65 system-ui,sans-serif;width:min(94vw,1060px);margin:3vh auto}header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,footer{justify-content:space-between}a,small{color:#89e3d0}h1{font-size:clamp(21px,3vw,30px);margin:8px 0}video{display:block;aspect-ratio:16/9;width:100%;max-height:67vh;background:black;border-radius:10px}nav{margin:15px 0}nav a{padding:6px 13px;border:1px solid #415464;color:#dfeafa;border-radius:8px;text-decoration:none}nav a[aria-current],nav a:hover{background:#89e3d0;color:#101920}p{color:#afc2ce;font-size:14px}footer{font-size:15px}
+</style>
+<header><small>MUJOCO　/　FRANKA PANDA</small><a href="https://github.com/DaoMeiDeXiaoZhu/Panda-ShelfRestocking">项目源码</a></header>
+<h1>超市补货 · 三视角采集演示</h1>
+<video controls autoplay playsinline muted></video>
+<nav aria-label="选择演示"></nav>
+<footer><span id="caption"></span><a id="download" download>下载本段原片</a></footer>
+<p>左侧为全景，右上为腕部视角，右下为桌面视角。视频由逆运动学专家脚本生成，按原速播放，无声。训练时使用全局和腕部两路相机。</p>
+<script>
+const items=[{"file": "01_单件直立上架.mp4", "plan_id": 28, "order": ["脉动"]}, {"file": "02_双件横倒扶正.mp4", "plan_id": 56, "order": ["雪碧", "红牛"]}, {"file": "03_三件先立后倒.mp4", "plan_id": 29, "order": ["营养快线", "Costa 咖啡", "雪碧"]}, {"file": "04_四件横倒连续扶正.mp4", "plan_id": 16, "order": ["可口可乐", "脉动", "营养快线", "Costa 咖啡"]}, {"file": "05_六商品混合补货.mp4", "plan_id": 14, "order": ["可口可乐", "雪碧", "红牛", "脉动", "营养快线", "Costa 咖啡"]}];
+const nav=document.querySelector('nav'),v=document.querySelector('video');
+items.forEach(x=>{const b=document.createElement('a');b.href='#'+x.file.slice(0,2);b.textContent=x.file.slice(0,-4).replace('_','　');nav.append(b)});
+let index=0;
+function play(){
+index=/^#0[1-5]$/.test(location.hash)?Number(location.hash.slice(1))-1:0;
+const item=items[index];v.src=item.file;
+document.querySelector('#download').href=item.file;
+document.querySelector('#caption').textContent='计划 '+item.plan_id+'　'+item.order.join(' → ');
+[...nav.children].forEach((a,i)=>i===index?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+v.play().catch(()=>{});
+}
+window.onhashchange=play;v.onended=()=>location.hash='0'+((index+1)%5+1);play();
+</script></html>
