@@ -1,0 +1,61 @@
+{
+  "test": [
+    817,
+    820,
+    1065,
+    726,
+    193,
+    282,
+    190,
+    1226
+  ],
+  "seen": [
+    817,
+    1065,
+    726,
+    1226
+  ],
+  "unseen": [
+    820,
+    193,
+    282,
+    190
+  ],
+  "upright_per_sku": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    3
+  ],
+  "lying_per_sku": [
+    3,
+    1,
+    2,
+    2,
+    3,
+    2
+  ],
+  "first_per_sku": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "first_lying": 2,
+  "seeds": [
+    1007291924,
+    1009545320,
+    1053918874,
+    1027415571,
+    1187263785,
+    1136194482,
+    1132844724,
+    1149329488
+  ],
+  "selection_seed": 20261230,
+  "note": "Seen denotes a combination repeated in both training sets. Unseen excludes train32 and val. All layouts and seeds are disjoint from train8, train32 and val."
+}

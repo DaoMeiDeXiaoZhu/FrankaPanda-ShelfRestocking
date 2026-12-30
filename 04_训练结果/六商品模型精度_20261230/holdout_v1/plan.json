@@ -1,0 +1,3176 @@
+{
+  "xml": "01_仿真与数采/franka_emika_panda/supermarket_panda.xml",
+  "xml_sha256": "6ce8f00ac6a1f4945d53fbc8bb049b52a526f30f8bf1e034304518500f9ee144",
+  "mujoco": "3.17.0",
+  "collision_geoms": {
+    "drink_cola": 14,
+    "drink_sprite": 14,
+    "drink_mizone": 24,
+    "drink_redbull": 14,
+    "drink_yykx": 24,
+    "drink_costa": 24
+  },
+  "timestep": 0.002,
+  "suite": "holdout",
+  "items": [
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3291776303,
+      "combo": [
+        0
+      ],
+      "lying": 0,
+      "index": 0
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 357616964,
+      "combo": [
+        0
+      ],
+      "lying": 1,
+      "index": 1
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 334265906,
+      "combo": [
+        1
+      ],
+      "lying": 0,
+      "index": 2
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 282683978,
+      "combo": [
+        1
+      ],
+      "lying": 1,
+      "index": 3
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2212279175,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 4
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3719923281,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 5
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 716601075,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 6
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1763675489,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 7
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2867197022,
+      "combo": [
+        4
+      ],
+      "lying": 0,
+      "index": 8
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1469146338,
+      "combo": [
+        4
+      ],
+      "lying": 1,
+      "index": 9
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2908878500,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 10
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2293171791,
+      "combo": [
+        5
+      ],
+      "lying": 1,
+      "index": 11
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1060912807,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 0,
+      "index": 12
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2227812873,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 1,
+      "index": 13
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 217378426,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 2,
+      "index": 14
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1690950000,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 0,
+      "index": 15
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 765672681,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 1,
+      "index": 16
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 778988097,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 2,
+      "index": 17
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2629288524,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 0,
+      "index": 18
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2015618015,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 1,
+      "index": 19
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3943530053,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 2,
+      "index": 20
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3336677975,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 0,
+      "index": 21
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2753225899,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 1,
+      "index": 22
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 593948658,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 2,
+      "index": 23
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 581772726,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 0,
+      "index": 24
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1538690890,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 1,
+      "index": 25
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2620469098,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 2,
+      "index": 26
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2870675538,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 0,
+      "index": 27
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 735220901,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 1,
+      "index": 28
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3219054450,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 2,
+      "index": 29
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 304003426,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 0,
+      "index": 30
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4091767128,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 1,
+      "index": 31
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3806281810,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 2,
+      "index": 32
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2809999663,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 0,
+      "index": 33
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4132899523,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 1,
+      "index": 34
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3054979226,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 2,
+      "index": 35
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3099830257,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 0,
+      "index": 36
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 987126719,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 1,
+      "index": 37
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2151478695,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 2,
+      "index": 38
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1025381269,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 39
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3704782943,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 40
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 221992909,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 41
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3439217463,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 42
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1020780382,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 43
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2108830520,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 44
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2673776905,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 45
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 346541892,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 46
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 379423980,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 47
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1672862696,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 48
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4294768884,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 49
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3388352691,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 50
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 329279184,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 51
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2944376030,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 52
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 772407129,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 53
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3398782033,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 54
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3441839365,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 55
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2869787341,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 56
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3265292150,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 0,
+      "index": 57
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2423341571,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 1,
+      "index": 58
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2222226165,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 2,
+      "index": 59
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 872608334,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 3,
+      "index": 60
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3167306951,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 0,
+      "index": 61
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3824606314,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 1,
+      "index": 62
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3144229273,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 2,
+      "index": 63
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3406727228,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 3,
+      "index": 64
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 986746053,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 0,
+      "index": 65
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2170761719,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 1,
+      "index": 66
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 817634026,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 2,
+      "index": 67
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3078616736,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 3,
+      "index": 68
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1617427809,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 0,
+      "index": 69
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3195416343,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 1,
+      "index": 70
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2917447335,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 2,
+      "index": 71
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1907380434,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 3,
+      "index": 72
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1009210739,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 73
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2436133847,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 74
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1517595300,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 75
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3031903956,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 76
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2750498272,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 77
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3611038778,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 78
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1146819208,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 79
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4053101742,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 80
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1555937167,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 81
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3260885353,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 82
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1958631499,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 83
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 512199766,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 84
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 909848712,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 85
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 444996724,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 86
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 215083938,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 87
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 312425093,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 88
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2877441101,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 89
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2747041155,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 90
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1761285972,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 91
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 256521774,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 92
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 510674101,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 93
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4028248676,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 94
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1574091767,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 95
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3622139443,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 96
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3019355641,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 97
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3199241063,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 98
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1233049489,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 99
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3985875293,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 100
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2942875755,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 101
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 389328045,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 102
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 888288116,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 103
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1384565706,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 104
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2507934039,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 105
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1748201597,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 106
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2058908572,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 107
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1237745102,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 108
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3122246546,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 109
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2068743446,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 110
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 146578699,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 111
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3547696900,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 112
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 989594785,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 113
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 946271512,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 114
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3888823264,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 115
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3576776705,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 116
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2527668966,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 117
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3852094731,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 118
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1828199056,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 119
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2681821096,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 120
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 110966477,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 121
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3475302122,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 122
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1622134648,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 123
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3182319130,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 124
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3316055131,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 125
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1601680911,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 126
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1091273381,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 127
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1061612289,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 128
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3894404565,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 129
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2721888226,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 130
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 319178236,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 131
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2193202867,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 132
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 660386655,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 133
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2075302070,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 134
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3908680224,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 135
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 420780430,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 136
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3625530941,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 137
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3440137481,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 138
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3585205373,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 139
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1848984773,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 140
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1567669388,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 4,
+      "index": 141
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 422271150,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 142
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2399602435,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 143
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3472589960,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 144
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3216865064,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 145
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2235152507,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 4,
+      "index": 146
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1612556487,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 147
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3360622838,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 148
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3636153089,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 149
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2135624771,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 150
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3089987916,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 4,
+      "index": 151
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 653644936,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 152
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 407418365,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 153
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3125440145,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 154
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2893036019,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 155
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1333504963,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 156
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3796892212,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 157
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1163761767,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 158
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2052421940,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 159
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3149854166,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 160
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2542991571,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 161
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2357966762,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 162
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4068203524,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 163
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2130072148,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 164
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3488275517,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 165
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4114260083,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 166
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 497205572,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 167
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4278369120,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 168
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2059728004,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 169
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2058356502,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 170
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3976387422,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 171
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 907345712,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 172
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2337326849,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 173
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2542548129,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 174
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2317440922,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 175
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2860400262,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 176
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 382242016,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 177
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2991118438,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 178
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2429762914,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 179
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2841164903,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 180
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1640274493,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 181
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3191203366,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 182
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4200798761,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 183
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3741799300,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 184
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 772518947,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 185
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1188693810,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 186
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1836631163,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 187
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1071178374,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 188
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1544037504,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 189
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 274761832,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 190
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 109259113,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 191
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2679092488,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 192
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1175302048,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 193
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1711466131,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 194
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2849217583,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 195
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3154125996,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 196
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2489869105,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 197
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2285679528,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 198
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1804674225,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 199
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 363192129,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 200
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 184424473,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 201
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1917080382,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 202
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4015231037,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 203
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2922462573,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 204
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1128330006,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 205
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1536279074,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 206
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1486579459,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 207
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1627510873,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 208
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3049222067,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 209
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2589589255,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 210
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2067620983,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 211
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1897170602,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 212
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3990570408,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 213
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1032812070,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 214
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2088406887,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 215
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 869018705,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 216
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2122287861,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 5,
+      "index": 217
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 373228591,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 218
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2104745396,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 219
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3850242422,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 220
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1654963244,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 221
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3775076724,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 222
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3693147810,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 5,
+      "index": 223
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1788673187,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 224
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 762497785,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 225
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4135451879,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 226
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2310663053,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 227
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2410433489,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 228
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3168685837,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 229
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 616778767,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 230
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3928238237,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 231
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 4152648128,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 232
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1417028080,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 233
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 751619345,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 234
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2112825776,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 235
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 961580083,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 236
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1798158636,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 237
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2532702091,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 238
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3274221809,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 239
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3021930132,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 240
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2745553872,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 241
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3450154005,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 242
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1192988010,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 243
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2460292310,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 244
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1258114938,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 245
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2327300557,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 246
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1173814662,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 247
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3975883062,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 248
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3098001163,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 249
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3314924171,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 250
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1665277197,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 251
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 1522678228,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 252
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 2872961408,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 253
+    },
+    {
+      "group": "holdout",
+      "episode": null,
+      "seed": 3785341966,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 6,
+      "index": 254
+    }
+  ]
+}

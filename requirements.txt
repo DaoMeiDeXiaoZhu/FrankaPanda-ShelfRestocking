@@ -1,0 +1,13 @@
+# Python 3.10 / Linux。Panda IK v2 数采、双相机预览、物理回放与视频验收。
+# 系统另需支持 libx264rgb 的 FFmpeg 和 EGL/OpenGL。桌面预览还需要中文字体。
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.16.0
+mujoco==3.17.0
+mink==1.3.0
+qpsolvers==4.13.0
+daqp==0.11.2
+glfw==2.11.0
+PyOpenGL==3.1.10
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86

@@ -1,0 +1,40 @@
+<mujocoinclude>
+  <asset>
+    <mesh name="m_gso_brisk" file="../market_assets/gso_products/gso_brisk.obj"/>
+    <texture type="2d" name="t_gso_brisk" file="market_assets/gso_products/gso_brisk.png"/>
+    <material name="mat_gso_brisk" texture="t_gso_brisk" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_pepsi" file="../market_assets/gso_products/gso_pepsi.obj"/>
+    <texture type="2d" name="t_gso_pepsi" file="market_assets/gso_products/gso_pepsi.png"/>
+    <material name="mat_gso_pepsi" texture="t_gso_pepsi" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_fresca" file="../market_assets/gso_products/gso_fresca.obj"/>
+    <texture type="2d" name="t_gso_fresca" file="market_assets/gso_products/gso_fresca.png"/>
+    <material name="mat_gso_fresca" texture="t_gso_fresca" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_sparkling" file="../market_assets/gso_products/gso_sparkling.obj"/>
+    <texture type="2d" name="t_gso_sparkling" file="market_assets/gso_products/gso_sparkling.png"/>
+    <material name="mat_gso_sparkling" texture="t_gso_sparkling" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_grape" file="../market_assets/gso_products/gso_grape.obj"/>
+    <texture type="2d" name="t_gso_grape" file="market_assets/gso_products/gso_grape.png"/>
+    <material name="mat_gso_grape" texture="t_gso_grape" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_cupcakes" file="../market_assets/gso_products/gso_cupcakes.obj"/>
+    <texture type="2d" name="t_gso_cupcakes" file="market_assets/gso_products/gso_cupcakes.png"/>
+    <material name="mat_gso_cupcakes" texture="t_gso_cupcakes" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_cloudcakes" file="../market_assets/gso_products/gso_cloudcakes.obj"/>
+    <texture type="2d" name="t_gso_cloudcakes" file="market_assets/gso_products/gso_cloudcakes.png"/>
+    <material name="mat_gso_cloudcakes" texture="t_gso_cloudcakes" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_coffee_can" file="../market_assets/gso_products/gso_coffee_can.obj"/>
+    <texture type="2d" name="t_gso_coffee_can" file="market_assets/gso_products/gso_coffee_can.png"/>
+    <material name="mat_gso_coffee_can" texture="t_gso_coffee_can" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_coffee_jar" file="../market_assets/gso_products/gso_coffee_jar.obj"/>
+    <texture type="2d" name="t_gso_coffee_jar" file="market_assets/gso_products/gso_coffee_jar.png"/>
+    <material name="mat_gso_coffee_jar" texture="t_gso_coffee_jar" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_nesquik" file="../market_assets/gso_products/gso_nesquik.obj"/>
+    <texture type="2d" name="t_gso_nesquik" file="market_assets/gso_products/gso_nesquik.png"/>
+    <material name="mat_gso_nesquik" texture="t_gso_nesquik" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_skinnycow" file="../market_assets/gso_products/gso_skinnycow.obj"/>
+    <texture type="2d" name="t_gso_skinnycow" file="market_assets/gso_products/gso_skinnycow.png"/>
+    <material name="mat_gso_skinnycow" texture="t_gso_skinnycow" roughness="0.38" specular="0.25"/>
+    <mesh name="m_gso_raisinets" file="../market_assets/gso_products/gso_raisinets.obj"/>
+    <texture type="2d" name="t_gso_raisinets" file="market_assets/gso_products/gso_raisinets.png"/>
+    <material name="mat_gso_raisinets" texture="t_gso_raisinets" roughness="0.38" specular="0.25"/>
+  </asset>
+</mujocoinclude>

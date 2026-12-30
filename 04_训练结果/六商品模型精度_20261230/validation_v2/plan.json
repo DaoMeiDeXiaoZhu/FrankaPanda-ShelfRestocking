@@ -1,0 +1,4090 @@
+{
+  "xml": "01_仿真与数采/franka_emika_panda/supermarket_panda_v2.xml",
+  "xml_sha256": "46f62f7fbd5ad248ad13a020087b4d3638c41b4a11b30d361bbe112650c73225",
+  "mujoco": "3.17.0",
+  "collision_geoms": {
+    "drink_cola": 10,
+    "drink_sprite": 7,
+    "drink_mizone": 25,
+    "drink_redbull": 11,
+    "drink_yykx": 25,
+    "drink_costa": 12
+  },
+  "timestep": 0.002,
+  "suite": "validation",
+  "items": [
+    {
+      "group": "single",
+      "episode": 0,
+      "seed": 13,
+      "combo": [
+        0
+      ],
+      "lying": 0,
+      "index": 0
+    },
+    {
+      "group": "single",
+      "episode": 2,
+      "seed": 2031,
+      "combo": [
+        0
+      ],
+      "lying": 0,
+      "index": 1
+    },
+    {
+      "group": "single",
+      "episode": 4,
+      "seed": 4049,
+      "combo": [
+        0
+      ],
+      "lying": 0,
+      "index": 2
+    },
+    {
+      "group": "single",
+      "episode": 1,
+      "seed": 1022,
+      "combo": [
+        0
+      ],
+      "lying": 1,
+      "index": 3
+    },
+    {
+      "group": "single",
+      "episode": 3,
+      "seed": 3040,
+      "combo": [
+        0
+      ],
+      "lying": 1,
+      "index": 4
+    },
+    {
+      "group": "single",
+      "episode": 5,
+      "seed": 5058,
+      "combo": [
+        0
+      ],
+      "lying": 1,
+      "index": 5
+    },
+    {
+      "group": "single",
+      "episode": 100,
+      "seed": 100913,
+      "combo": [
+        1
+      ],
+      "lying": 0,
+      "index": 6
+    },
+    {
+      "group": "single",
+      "episode": 102,
+      "seed": 118769,
+      "combo": [
+        1
+      ],
+      "lying": 0,
+      "index": 7
+    },
+    {
+      "group": "single",
+      "episode": 104,
+      "seed": 104949,
+      "combo": [
+        1
+      ],
+      "lying": 0,
+      "index": 8
+    },
+    {
+      "group": "single",
+      "episode": 101,
+      "seed": 109841,
+      "combo": [
+        1
+      ],
+      "lying": 1,
+      "index": 9
+    },
+    {
+      "group": "single",
+      "episode": 103,
+      "seed": 103940,
+      "combo": [
+        1
+      ],
+      "lying": 1,
+      "index": 10
+    },
+    {
+      "group": "single",
+      "episode": 105,
+      "seed": 105958,
+      "combo": [
+        1
+      ],
+      "lying": 1,
+      "index": 11
+    },
+    {
+      "group": "single",
+      "episode": 200,
+      "seed": 201813,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 12
+    },
+    {
+      "group": "single",
+      "episode": 202,
+      "seed": 203831,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 13
+    },
+    {
+      "group": "single",
+      "episode": 204,
+      "seed": 205849,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 14
+    },
+    {
+      "group": "single",
+      "episode": 201,
+      "seed": 202822,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 15
+    },
+    {
+      "group": "single",
+      "episode": 203,
+      "seed": 204840,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 16
+    },
+    {
+      "group": "single",
+      "episode": 205,
+      "seed": 206858,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 17
+    },
+    {
+      "group": "single",
+      "episode": 300,
+      "seed": 302713,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 18
+    },
+    {
+      "group": "single",
+      "episode": 302,
+      "seed": 304731,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 19
+    },
+    {
+      "group": "single",
+      "episode": 304,
+      "seed": 306749,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 20
+    },
+    {
+      "group": "single",
+      "episode": 301,
+      "seed": 303722,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 21
+    },
+    {
+      "group": "single",
+      "episode": 303,
+      "seed": 305740,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 22
+    },
+    {
+      "group": "single",
+      "episode": 305,
+      "seed": 307758,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 23
+    },
+    {
+      "group": "single",
+      "episode": 400,
+      "seed": 403613,
+      "combo": [
+        4
+      ],
+      "lying": 0,
+      "index": 24
+    },
+    {
+      "group": "single",
+      "episode": 402,
+      "seed": 405631,
+      "combo": [
+        4
+      ],
+      "lying": 0,
+      "index": 25
+    },
+    {
+      "group": "single",
+      "episode": 404,
+      "seed": 407649,
+      "combo": [
+        4
+      ],
+      "lying": 0,
+      "index": 26
+    },
+    {
+      "group": "single",
+      "episode": 401,
+      "seed": 404622,
+      "combo": [
+        4
+      ],
+      "lying": 1,
+      "index": 27
+    },
+    {
+      "group": "single",
+      "episode": 403,
+      "seed": 406640,
+      "combo": [
+        4
+      ],
+      "lying": 1,
+      "index": 28
+    },
+    {
+      "group": "single",
+      "episode": 405,
+      "seed": 408658,
+      "combo": [
+        4
+      ],
+      "lying": 1,
+      "index": 29
+    },
+    {
+      "group": "single",
+      "episode": 500,
+      "seed": 504513,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 30
+    },
+    {
+      "group": "single",
+      "episode": 502,
+      "seed": 506531,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 31
+    },
+    {
+      "group": "single",
+      "episode": 504,
+      "seed": 508549,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 32
+    },
+    {
+      "group": "single",
+      "episode": 501,
+      "seed": 505522,
+      "combo": [
+        5
+      ],
+      "lying": 1,
+      "index": 33
+    },
+    {
+      "group": "single",
+      "episode": 503,
+      "seed": 507540,
+      "combo": [
+        5
+      ],
+      "lying": 1,
+      "index": 34
+    },
+    {
+      "group": "single",
+      "episode": 505,
+      "seed": 509558,
+      "combo": [
+        5
+      ],
+      "lying": 1,
+      "index": 35
+    },
+    {
+      "group": "peak",
+      "episode": 7230,
+      "seed": 7295083,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 36
+    },
+    {
+      "group": "peak",
+      "episode": 9923,
+      "seed": 10028158,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 37
+    },
+    {
+      "group": "peak",
+      "episode": 10384,
+      "seed": 10477469,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 38
+    },
+    {
+      "group": "rejected",
+      "episode": 7831,
+      "seed": 7901492,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 39
+    },
+    {
+      "group": "rejected",
+      "episode": 8849,
+      "seed": 8928654,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 6,
+      "index": 40
+    },
+    {
+      "group": "rejected",
+      "episode": 8707,
+      "seed": 8785376,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 41
+    },
+    {
+      "group": "rejected",
+      "episode": 8106,
+      "seed": 8178967,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 42
+    },
+    {
+      "group": "audit",
+      "episode": 4556,
+      "seed": 4597017,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 43
+    },
+    {
+      "group": "audit",
+      "episode": 4580,
+      "seed": 4621233,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 44
+    },
+    {
+      "group": "audit",
+      "episode": 3909,
+      "seed": 3944194,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 45
+    },
+    {
+      "group": "audit",
+      "episode": 3470,
+      "seed": 3501243,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 46
+    },
+    {
+      "group": "audit",
+      "episode": 1962,
+      "seed": 1979671,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 47
+    },
+    {
+      "group": "audit",
+      "episode": 1459,
+      "seed": 1472144,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 48
+    },
+    {
+      "group": "audit",
+      "episode": 5675,
+      "seed": 5726088,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 5,
+      "index": 49
+    },
+    {
+      "group": "audit",
+      "episode": 3573,
+      "seed": 3605170,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 50
+    },
+    {
+      "group": "audit",
+      "episode": 1690,
+      "seed": 1705223,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 0,
+      "index": 51
+    },
+    {
+      "group": "audit",
+      "episode": 4142,
+      "seed": 4179291,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 52
+    },
+    {
+      "group": "audit",
+      "episode": 2743,
+      "seed": 2767700,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 53
+    },
+    {
+      "group": "audit",
+      "episode": 4121,
+      "seed": 4158102,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 54
+    },
+    {
+      "group": "audit",
+      "episode": 172,
+      "seed": 173561,
+      "combo": [
+        1
+      ],
+      "lying": 0,
+      "index": 55
+    },
+    {
+      "group": "audit",
+      "episode": 631,
+      "seed": 636692,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 1,
+      "index": 56
+    },
+    {
+      "group": "audit",
+      "episode": 1417,
+      "seed": 1429766,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 57
+    },
+    {
+      "group": "audit",
+      "episode": 2289,
+      "seed": 2309614,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 58
+    },
+    {
+      "group": "audit",
+      "episode": 3995,
+      "seed": 4030968,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 59
+    },
+    {
+      "group": "audit",
+      "episode": 1524,
+      "seed": 1537729,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 0,
+      "index": 60
+    },
+    {
+      "group": "audit",
+      "episode": 4433,
+      "seed": 4472910,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 61
+    },
+    {
+      "group": "audit",
+      "episode": 3617,
+      "seed": 3649566,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 62
+    },
+    {
+      "group": "audit",
+      "episode": 3152,
+      "seed": 3180381,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 63
+    },
+    {
+      "group": "audit",
+      "episode": 1458,
+      "seed": 1471135,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 64
+    },
+    {
+      "group": "audit",
+      "episode": 517,
+      "seed": 521666,
+      "combo": [
+        5
+      ],
+      "lying": 1,
+      "index": 65
+    },
+    {
+      "group": "audit",
+      "episode": 97,
+      "seed": 97886,
+      "combo": [
+        0
+      ],
+      "lying": 1,
+      "index": 66
+    },
+    {
+      "group": "audit",
+      "episode": 5019,
+      "seed": 5064184,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 67
+    },
+    {
+      "group": "audit",
+      "episode": 2542,
+      "seed": 2564891,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 68
+    },
+    {
+      "group": "audit",
+      "episode": 1294,
+      "seed": 1305659,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 69
+    },
+    {
+      "group": "audit",
+      "episode": 5008,
+      "seed": 5053085,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 70
+    },
+    {
+      "group": "audit",
+      "episode": 477,
+      "seed": 481306,
+      "combo": [
+        4
+      ],
+      "lying": 1,
+      "index": 71
+    },
+    {
+      "group": "audit",
+      "episode": 3295,
+      "seed": 3324668,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 72
+    },
+    {
+      "group": "audit",
+      "episode": 3170,
+      "seed": 3198543,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 73
+    },
+    {
+      "group": "audit",
+      "episode": 1967,
+      "seed": 1984716,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 74
+    },
+    {
+      "group": "audit",
+      "episode": 5200,
+      "seed": 5246813,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 75
+    },
+    {
+      "group": "audit",
+      "episode": 7448,
+      "seed": 7515045,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 76
+    },
+    {
+      "group": "audit",
+      "episode": 1697,
+      "seed": 1712286,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 3,
+      "index": 77
+    },
+    {
+      "group": "audit",
+      "episode": 3833,
+      "seed": 3867510,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 78
+    },
+    {
+      "group": "audit",
+      "episode": 3552,
+      "seed": 3583981,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 79
+    },
+    {
+      "group": "audit",
+      "episode": 4530,
+      "seed": 4578702,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 80
+    },
+    {
+      "group": "audit",
+      "episode": 708,
+      "seed": 714385,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 0,
+      "index": 81
+    },
+    {
+      "group": "audit",
+      "episode": 350,
+      "seed": 353163,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 82
+    },
+    {
+      "group": "audit",
+      "episode": 1366,
+      "seed": 1378307,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 83
+    },
+    {
+      "group": "audit",
+      "episode": 2274,
+      "seed": 2294479,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 84
+    },
+    {
+      "group": "audit",
+      "episode": 1368,
+      "seed": 1380325,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 85
+    },
+    {
+      "group": "audit",
+      "episode": 5388,
+      "seed": 5444424,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 86
+    },
+    {
+      "group": "audit",
+      "episode": 1275,
+      "seed": 1286488,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 87
+    },
+    {
+      "group": "audit",
+      "episode": 6679,
+      "seed": 6739124,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 88
+    },
+    {
+      "group": "audit",
+      "episode": 736,
+      "seed": 742637,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 1,
+      "index": 89
+    },
+    {
+      "group": "audit",
+      "episode": 1946,
+      "seed": 1963527,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 90
+    },
+    {
+      "group": "audit",
+      "episode": 2376,
+      "seed": 2397397,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 91
+    },
+    {
+      "group": "audit",
+      "episode": 936,
+      "seed": 944437,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 0,
+      "index": 92
+    },
+    {
+      "group": "audit",
+      "episode": 4549,
+      "seed": 4597873,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 93
+    },
+    {
+      "group": "audit",
+      "episode": 3183,
+      "seed": 3211660,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 3,
+      "index": 94
+    },
+    {
+      "group": "audit",
+      "episode": 974,
+      "seed": 982779,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 2,
+      "index": 95
+    },
+    {
+      "group": "audit",
+      "episode": 2626,
+      "seed": 2657566,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 96
+    },
+    {
+      "group": "audit",
+      "episode": 2569,
+      "seed": 2592134,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 97
+    },
+    {
+      "group": "audit",
+      "episode": 1715,
+      "seed": 1730448,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 1,
+      "index": 98
+    },
+    {
+      "group": "audit",
+      "episode": 4003,
+      "seed": 4039040,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 99
+    },
+    {
+      "group": "audit",
+      "episode": 2004,
+      "seed": 2022049,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 100
+    },
+    {
+      "group": "audit",
+      "episode": 1179,
+      "seed": 1189624,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 101
+    },
+    {
+      "group": "audit",
+      "episode": 3102,
+      "seed": 3129931,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 102
+    },
+    {
+      "group": "audit",
+      "episode": 6831,
+      "seed": 6892492,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 103
+    },
+    {
+      "group": "audit",
+      "episode": 4862,
+      "seed": 4913690,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 104
+    },
+    {
+      "group": "audit",
+      "episode": 8980,
+      "seed": 9060833,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 105
+    },
+    {
+      "group": "audit",
+      "episode": 6014,
+      "seed": 6068139,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 106
+    },
+    {
+      "group": "audit",
+      "episode": 611,
+      "seed": 616512,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 2,
+      "index": 107
+    },
+    {
+      "group": "audit",
+      "episode": 2884,
+      "seed": 2909969,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 108
+    },
+    {
+      "group": "audit",
+      "episode": 2390,
+      "seed": 2419442,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 109
+    },
+    {
+      "group": "audit",
+      "episode": 7581,
+      "seed": 7657161,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 110
+    },
+    {
+      "group": "audit",
+      "episode": 802,
+      "seed": 809231,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 1,
+      "index": 111
+    },
+    {
+      "group": "audit",
+      "episode": 1630,
+      "seed": 1644683,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 3,
+      "index": 112
+    },
+    {
+      "group": "audit",
+      "episode": 3073,
+      "seed": 3100670,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 113
+    },
+    {
+      "group": "audit",
+      "episode": 3626,
+      "seed": 3658647,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 114
+    },
+    {
+      "group": "audit",
+      "episode": 2043,
+      "seed": 2061400,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 115
+    },
+    {
+      "group": "audit",
+      "episode": 6919,
+      "seed": 6981284,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 116
+    },
+    {
+      "group": "audit",
+      "episode": 914,
+      "seed": 922239,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 2,
+      "index": 117
+    },
+    {
+      "group": "audit",
+      "episode": 978,
+      "seed": 986815,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 0,
+      "index": 118
+    },
+    {
+      "group": "audit",
+      "episode": 1481,
+      "seed": 1494342,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 119
+    },
+    {
+      "group": "audit",
+      "episode": 2574,
+      "seed": 2597179,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 120
+    },
+    {
+      "group": "audit",
+      "episode": 3130,
+      "seed": 3158183,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 121
+    },
+    {
+      "group": "audit",
+      "episode": 1936,
+      "seed": 1953437,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 122
+    },
+    {
+      "group": "audit",
+      "episode": 1807,
+      "seed": 1823276,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 3,
+      "index": 123
+    },
+    {
+      "group": "audit",
+      "episode": 1789,
+      "seed": 1805114,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 0,
+      "index": 124
+    },
+    {
+      "group": "audit",
+      "episode": 3975,
+      "seed": 4010788,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 125
+    },
+    {
+      "group": "audit",
+      "episode": 3675,
+      "seed": 3708088,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 126
+    },
+    {
+      "group": "audit",
+      "episode": 4977,
+      "seed": 5021806,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 127
+    },
+    {
+      "group": "audit",
+      "episode": 2199,
+      "seed": 2218804,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 128
+    },
+    {
+      "group": "audit",
+      "episode": 1412,
+      "seed": 1424721,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 129
+    },
+    {
+      "group": "audit",
+      "episode": 2615,
+      "seed": 2638548,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 130
+    },
+    {
+      "group": "audit",
+      "episode": 621,
+      "seed": 626602,
+      "combo": [
+        0,
+        1
+      ],
+      "lying": 0,
+      "index": 131
+    },
+    {
+      "group": "audit",
+      "episode": 2119,
+      "seed": 2138084,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 132
+    },
+    {
+      "group": "audit",
+      "episode": 4980,
+      "seed": 5024833,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 133
+    },
+    {
+      "group": "audit",
+      "episode": 2996,
+      "seed": 3022977,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 134
+    },
+    {
+      "group": "audit",
+      "episode": 2198,
+      "seed": 2225714,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 135
+    },
+    {
+      "group": "audit",
+      "episode": 2982,
+      "seed": 3008851,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 136
+    },
+    {
+      "group": "audit",
+      "episode": 4046,
+      "seed": 4082427,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 137
+    },
+    {
+      "group": "audit",
+      "episode": 2500,
+      "seed": 2522513,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 138
+    },
+    {
+      "group": "audit",
+      "episode": 3886,
+      "seed": 3928906,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 139
+    },
+    {
+      "group": "audit",
+      "episode": 7866,
+      "seed": 7936807,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 140
+    },
+    {
+      "group": "audit",
+      "episode": 5662,
+      "seed": 5728809,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 141
+    },
+    {
+      "group": "audit",
+      "episode": 893,
+      "seed": 901050,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 2,
+      "index": 142
+    },
+    {
+      "group": "audit",
+      "episode": 159,
+      "seed": 160444,
+      "combo": [
+        1
+      ],
+      "lying": 1,
+      "index": 143
+    },
+    {
+      "group": "audit",
+      "episode": 780,
+      "seed": 787033,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 0,
+      "index": 144
+    },
+    {
+      "group": "audit",
+      "episode": 3194,
+      "seed": 3222759,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 4,
+      "index": 145
+    },
+    {
+      "group": "audit",
+      "episode": 2652,
+      "seed": 2707557,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 146
+    },
+    {
+      "group": "audit",
+      "episode": 4770,
+      "seed": 4820862,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 147
+    },
+    {
+      "group": "audit",
+      "episode": 1627,
+      "seed": 1641656,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 0,
+      "index": 148
+    },
+    {
+      "group": "audit",
+      "episode": 5803,
+      "seed": 5855240,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 149
+    },
+    {
+      "group": "audit",
+      "episode": 4358,
+      "seed": 4397235,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 150
+    },
+    {
+      "group": "audit",
+      "episode": 10788,
+      "seed": 10885105,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 6,
+      "index": 151
+    },
+    {
+      "group": "audit",
+      "episode": 7283,
+      "seed": 7348560,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 152
+    },
+    {
+      "group": "audit",
+      "episode": 3952,
+      "seed": 3987581,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 153
+    },
+    {
+      "group": "audit",
+      "episode": 3046,
+      "seed": 3073427,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 154
+    },
+    {
+      "group": "audit",
+      "episode": 4178,
+      "seed": 4215615,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 155
+    },
+    {
+      "group": "audit",
+      "episode": 584,
+      "seed": 589269,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 156
+    },
+    {
+      "group": "audit",
+      "episode": 8173,
+      "seed": 8246570,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 157
+    },
+    {
+      "group": "audit",
+      "episode": 4169,
+      "seed": 4206534,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 158
+    },
+    {
+      "group": "audit",
+      "episode": 8470,
+      "seed": 8546243,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 159
+    },
+    {
+      "group": "audit",
+      "episode": 6198,
+      "seed": 6253795,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 160
+    },
+    {
+      "group": "audit",
+      "episode": 1295,
+      "seed": 1306668,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 161
+    },
+    {
+      "group": "audit",
+      "episode": 889,
+      "seed": 897014,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 1,
+      "index": 162
+    },
+    {
+      "group": "audit",
+      "episode": 1064,
+      "seed": 1073589,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 2,
+      "index": 163
+    },
+    {
+      "group": "audit",
+      "episode": 2673,
+      "seed": 2697070,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 164
+    },
+    {
+      "group": "audit",
+      "episode": 4939,
+      "seed": 4983464,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 165
+    },
+    {
+      "group": "audit",
+      "episode": 6930,
+      "seed": 6992383,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 166
+    },
+    {
+      "group": "audit",
+      "episode": 1523,
+      "seed": 1536720,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 3,
+      "index": 167
+    },
+    {
+      "group": "audit",
+      "episode": 1252,
+      "seed": 1263281,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 168
+    },
+    {
+      "group": "audit",
+      "episode": 833,
+      "seed": 840510,
+      "combo": [
+        0,
+        4
+      ],
+      "lying": 2,
+      "index": 169
+    },
+    {
+      "group": "audit",
+      "episode": 3499,
+      "seed": 3530504,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 170
+    },
+    {
+      "group": "audit",
+      "episode": 1573,
+      "seed": 1587170,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 1,
+      "index": 171
+    },
+    {
+      "group": "audit",
+      "episode": 4905,
+      "seed": 4949158,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 172
+    },
+    {
+      "group": "audit",
+      "episode": 2683,
+      "seed": 2707160,
+      "combo": [
+        1,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 173
+    },
+    {
+      "group": "audit",
+      "episode": 5732,
+      "seed": 5783601,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 174
+    },
+    {
+      "group": "audit",
+      "episode": 2463,
+      "seed": 2485180,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 175
+    },
+    {
+      "group": "audit",
+      "episode": 1923,
+      "seed": 1940320,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 176
+    },
+    {
+      "group": "audit",
+      "episode": 2268,
+      "seed": 2288425,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 177
+    },
+    {
+      "group": "audit",
+      "episode": 6255,
+      "seed": 6311308,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 178
+    },
+    {
+      "group": "audit",
+      "episode": 7410,
+      "seed": 7476703,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 179
+    },
+    {
+      "group": "audit",
+      "episode": 1077,
+      "seed": 1086706,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 0,
+      "index": 180
+    },
+    {
+      "group": "audit",
+      "episode": 2125,
+      "seed": 2144138,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 181
+    },
+    {
+      "group": "audit",
+      "episode": 3619,
+      "seed": 3651584,
+      "combo": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 182
+    },
+    {
+      "group": "audit",
+      "episode": 849,
+      "seed": 856654,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 0,
+      "index": 183
+    },
+    {
+      "group": "audit",
+      "episode": 2846,
+      "seed": 2871627,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 184
+    },
+    {
+      "group": "audit",
+      "episode": 1869,
+      "seed": 1885834,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 185
+    },
+    {
+      "group": "audit",
+      "episode": 1083,
+      "seed": 1092760,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 0,
+      "index": 186
+    },
+    {
+      "group": "audit",
+      "episode": 2705,
+      "seed": 2729358,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 187
+    },
+    {
+      "group": "audit",
+      "episode": 1163,
+      "seed": 1173480,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 188
+    },
+    {
+      "group": "audit",
+      "episode": 773,
+      "seed": 779970,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 2,
+      "index": 189
+    },
+    {
+      "group": "audit",
+      "episode": 2853,
+      "seed": 2878690,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 190
+    },
+    {
+      "group": "audit",
+      "episode": 5730,
+      "seed": 5781583,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 191
+    },
+    {
+      "group": "audit",
+      "episode": 2995,
+      "seed": 3021968,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 192
+    },
+    {
+      "group": "audit",
+      "episode": 1437,
+      "seed": 1449946,
+      "combo": [
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 193
+    },
+    {
+      "group": "audit",
+      "episode": 4280,
+      "seed": 4318533,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 194
+    },
+    {
+      "group": "audit",
+      "episode": 3839,
+      "seed": 3881483,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 195
+    },
+    {
+      "group": "audit",
+      "episode": 2882,
+      "seed": 2907951,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 196
+    },
+    {
+      "group": "audit",
+      "episode": 6259,
+      "seed": 6315344,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 197
+    },
+    {
+      "group": "audit",
+      "episode": 1834,
+      "seed": 1850519,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 198
+    },
+    {
+      "group": "audit",
+      "episode": 1636,
+      "seed": 1650737,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 1,
+      "index": 199
+    },
+    {
+      "group": "audit",
+      "episode": 2738,
+      "seed": 2762655,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 200
+    },
+    {
+      "group": "audit",
+      "episode": 3171,
+      "seed": 3199552,
+      "combo": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 201
+    },
+    {
+      "group": "audit",
+      "episode": 2429,
+      "seed": 2450874,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 202
+    },
+    {
+      "group": "audit",
+      "episode": 2456,
+      "seed": 2478117,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 203
+    },
+    {
+      "group": "audit",
+      "episode": 4678,
+      "seed": 4720115,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 204
+    },
+    {
+      "group": "audit",
+      "episode": 1877,
+      "seed": 1893906,
+      "combo": [
+        0,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 205
+    },
+    {
+      "group": "audit",
+      "episode": 4627,
+      "seed": 4668656,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 206
+    },
+    {
+      "group": "audit",
+      "episode": 2474,
+      "seed": 2496279,
+      "combo": [
+        1,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 207
+    },
+    {
+      "group": "audit",
+      "episode": 6059,
+      "seed": 6113544,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 208
+    },
+    {
+      "group": "audit",
+      "episode": 1364,
+      "seed": 1376289,
+      "combo": [
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 209
+    },
+    {
+      "group": "audit",
+      "episode": 2712,
+      "seed": 2736421,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 210
+    },
+    {
+      "group": "audit",
+      "episode": 1762,
+      "seed": 1777871,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 1,
+      "index": 211
+    },
+    {
+      "group": "audit",
+      "episode": 1752,
+      "seed": 1767781,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 3,
+      "index": 212
+    },
+    {
+      "group": "audit",
+      "episode": 1075,
+      "seed": 1084688,
+      "combo": [
+        1,
+        4
+      ],
+      "lying": 1,
+      "index": 213
+    },
+    {
+      "group": "audit",
+      "episode": 4439,
+      "seed": 4478964,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 214
+    },
+    {
+      "group": "audit",
+      "episode": 985,
+      "seed": 993878,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 1,
+      "index": 215
+    },
+    {
+      "group": "audit",
+      "episode": 7053,
+      "seed": 7116490,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 216
+    },
+    {
+      "group": "audit",
+      "episode": 6034,
+      "seed": 6088319,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 217
+    },
+    {
+      "group": "audit",
+      "episode": 4462,
+      "seed": 4502171,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 218
+    },
+    {
+      "group": "audit",
+      "episode": 82,
+      "seed": 82751,
+      "combo": [
+        0
+      ],
+      "lying": 0,
+      "index": 219
+    },
+    {
+      "group": "audit",
+      "episode": 3503,
+      "seed": 3534540,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 220
+    },
+    {
+      "group": "audit",
+      "episode": 680,
+      "seed": 686133,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 2,
+      "index": 221
+    },
+    {
+      "group": "audit",
+      "episode": 3029,
+      "seed": 3056274,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 4,
+      "index": 222
+    },
+    {
+      "group": "audit",
+      "episode": 4235,
+      "seed": 4281047,
+      "combo": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 223
+    },
+    {
+      "group": "audit",
+      "episode": 5540,
+      "seed": 5589873,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 224
+    },
+    {
+      "group": "audit",
+      "episode": 5253,
+      "seed": 5300290,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 225
+    },
+    {
+      "group": "audit",
+      "episode": 349,
+      "seed": 360073,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 226
+    },
+    {
+      "group": "audit",
+      "episode": 3938,
+      "seed": 3973455,
+      "combo": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 227
+    },
+    {
+      "group": "audit",
+      "episode": 2090,
+      "seed": 2108823,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 228
+    },
+    {
+      "group": "audit",
+      "episode": 4767,
+      "seed": 4809916,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 229
+    },
+    {
+      "group": "audit",
+      "episode": 1088,
+      "seed": 1097805,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 2,
+      "index": 230
+    },
+    {
+      "group": "audit",
+      "episode": 1645,
+      "seed": 1659818,
+      "combo": [
+        0,
+        1,
+        3
+      ],
+      "lying": 2,
+      "index": 231
+    },
+    {
+      "group": "audit",
+      "episode": 7681,
+      "seed": 7765980,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 232
+    },
+    {
+      "group": "audit",
+      "episode": 9088,
+      "seed": 9169805,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 233
+    },
+    {
+      "group": "audit",
+      "episode": 4014,
+      "seed": 4050139,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 4,
+      "index": 234
+    },
+    {
+      "group": "audit",
+      "episode": 4287,
+      "seed": 4325596,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 235
+    },
+    {
+      "group": "audit",
+      "episode": 5041,
+      "seed": 5086382,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 236
+    },
+    {
+      "group": "audit",
+      "episode": 3486,
+      "seed": 3517387,
+      "combo": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 237
+    },
+    {
+      "group": "audit",
+      "episode": 7799,
+      "seed": 7869204,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 238
+    },
+    {
+      "group": "audit",
+      "episode": 8242,
+      "seed": 8316191,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 239
+    },
+    {
+      "group": "audit",
+      "episode": 2164,
+      "seed": 2183489,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 240
+    },
+    {
+      "group": "audit",
+      "episode": 2568,
+      "seed": 2591125,
+      "combo": [
+        1,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 241
+    },
+    {
+      "group": "audit",
+      "episode": 4903,
+      "seed": 4947140,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 242
+    },
+    {
+      "group": "audit",
+      "episode": 1804,
+      "seed": 1820249,
+      "combo": [
+        0,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 243
+    },
+    {
+      "group": "audit",
+      "episode": 3419,
+      "seed": 3449784,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 4,
+      "index": 244
+    },
+    {
+      "group": "audit",
+      "episode": 6596,
+      "seed": 6655377,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 245
+    },
+    {
+      "group": "audit",
+      "episode": 2477,
+      "seed": 2499306,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 2,
+      "index": 246
+    },
+    {
+      "group": "audit",
+      "episode": 3742,
+      "seed": 3791529,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 247
+    },
+    {
+      "group": "audit",
+      "episode": 4276,
+      "seed": 4314497,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 248
+    },
+    {
+      "group": "audit",
+      "episode": 490,
+      "seed": 494423,
+      "combo": [
+        4
+      ],
+      "lying": 0,
+      "index": 249
+    },
+    {
+      "group": "audit",
+      "episode": 1233,
+      "seed": 1244110,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 250
+    },
+    {
+      "group": "audit",
+      "episode": 6706,
+      "seed": 6766367,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 251
+    },
+    {
+      "group": "audit",
+      "episode": 3780,
+      "seed": 3814033,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 252
+    },
+    {
+      "group": "audit",
+      "episode": 2531,
+      "seed": 2553792,
+      "combo": [
+        1,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 253
+    },
+    {
+      "group": "audit",
+      "episode": 4728,
+      "seed": 4770565,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 3,
+      "index": 254
+    },
+    {
+      "group": "audit",
+      "episode": 1779,
+      "seed": 1802943,
+      "combo": [
+        0,
+        1,
+        5
+      ],
+      "lying": 2,
+      "index": 255
+    },
+    {
+      "group": "audit",
+      "episode": 5727,
+      "seed": 5778556,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 3,
+      "index": 256
+    },
+    {
+      "group": "audit",
+      "episode": 1165,
+      "seed": 1175498,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 257
+    },
+    {
+      "group": "audit",
+      "episode": 3382,
+      "seed": 3412451,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 258
+    },
+    {
+      "group": "audit",
+      "episode": 3987,
+      "seed": 4022896,
+      "combo": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 259
+    },
+    {
+      "group": "audit",
+      "episode": 1957,
+      "seed": 1982545,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 260
+    },
+    {
+      "group": "audit",
+      "episode": 744,
+      "seed": 750709,
+      "combo": [
+        0,
+        3
+      ],
+      "lying": 0,
+      "index": 261
+    },
+    {
+      "group": "audit",
+      "episode": 3316,
+      "seed": 3345857,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 262
+    },
+    {
+      "group": "audit",
+      "episode": 2361,
+      "seed": 2382262,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 0,
+      "index": 263
+    },
+    {
+      "group": "audit",
+      "episode": 6504,
+      "seed": 6570468,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 264
+    },
+    {
+      "group": "audit",
+      "episode": 3796,
+      "seed": 3830177,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 265
+    },
+    {
+      "group": "audit",
+      "episode": 2212,
+      "seed": 2231921,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 266
+    },
+    {
+      "group": "audit",
+      "episode": 1692,
+      "seed": 1707241,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 2,
+      "index": 267
+    },
+    {
+      "group": "audit",
+      "episode": 271,
+      "seed": 273452,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 268
+    },
+    {
+      "group": "audit",
+      "episode": 4744,
+      "seed": 4786709,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 269
+    },
+    {
+      "group": "audit",
+      "episode": 1546,
+      "seed": 1559927,
+      "combo": [
+        0,
+        1,
+        2
+      ],
+      "lying": 2,
+      "index": 270
+    },
+    {
+      "group": "audit",
+      "episode": 2150,
+      "seed": 2169363,
+      "combo": [
+        0,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 271
+    },
+    {
+      "group": "audit",
+      "episode": 278,
+      "seed": 280515,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 272
+    },
+    {
+      "group": "audit",
+      "episode": 6743,
+      "seed": 6811619,
+      "combo": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 273
+    },
+    {
+      "group": "audit",
+      "episode": 7208,
+      "seed": 7272885,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 274
+    },
+    {
+      "group": "audit",
+      "episode": 1108,
+      "seed": 1117985,
+      "combo": [
+        1,
+        5
+      ],
+      "lying": 1,
+      "index": 275
+    },
+    {
+      "group": "audit",
+      "episode": 2804,
+      "seed": 2829249,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 1,
+      "index": 276
+    },
+    {
+      "group": "audit",
+      "episode": 2209,
+      "seed": 2228894,
+      "combo": [
+        0,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 277
+    },
+    {
+      "group": "audit",
+      "episode": 5503,
+      "seed": 5552540,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 278
+    },
+    {
+      "group": "audit",
+      "episode": 4856,
+      "seed": 4899717,
+      "combo": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 279
+    },
+    {
+      "group": "audit",
+      "episode": 2343,
+      "seed": 2364100,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 280
+    },
+    {
+      "group": "audit",
+      "episode": 7444,
+      "seed": 7518928,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 281
+    },
+    {
+      "group": "audit",
+      "episode": 2311,
+      "seed": 2331812,
+      "combo": [
+        1,
+        2,
+        3
+      ],
+      "lying": 1,
+      "index": 282
+    },
+    {
+      "group": "audit",
+      "episode": 5525,
+      "seed": 5574738,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 5,
+      "index": 283
+    },
+    {
+      "group": "audit",
+      "episode": 1217,
+      "seed": 1227966,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 284
+    },
+    {
+      "group": "audit",
+      "episode": 4776,
+      "seed": 4818997,
+      "combo": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 285
+    },
+    {
+      "group": "audit",
+      "episode": 2803,
+      "seed": 2828240,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 286
+    },
+    {
+      "group": "audit",
+      "episode": 2925,
+      "seed": 2951338,
+      "combo": [
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 287
+    },
+    {
+      "group": "audit",
+      "episode": 2875,
+      "seed": 2900888,
+      "combo": [
+        2,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 288
+    },
+    {
+      "group": "audit",
+      "episode": 913,
+      "seed": 921230,
+      "combo": [
+        1,
+        2
+      ],
+      "lying": 1,
+      "index": 289
+    },
+    {
+      "group": "audit",
+      "episode": 2781,
+      "seed": 2806042,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 290
+    },
+    {
+      "group": "audit",
+      "episode": 2061,
+      "seed": 2087481,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 0,
+      "index": 291
+    },
+    {
+      "group": "audit",
+      "episode": 679,
+      "seed": 685124,
+      "combo": [
+        0,
+        2
+      ],
+      "lying": 1,
+      "index": 292
+    },
+    {
+      "group": "audit",
+      "episode": 7252,
+      "seed": 7317281,
+      "combo": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 293
+    },
+    {
+      "group": "audit",
+      "episode": 2048,
+      "seed": 2066445,
+      "combo": [
+        0,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 294
+    },
+    {
+      "group": "audit",
+      "episode": 3358,
+      "seed": 3388235,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 3,
+      "index": 295
+    },
+    {
+      "group": "audit",
+      "episode": 4411,
+      "seed": 4450712,
+      "combo": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 1,
+      "index": 296
+    },
+    {
+      "group": "audit",
+      "episode": 4294,
+      "seed": 4332659,
+      "combo": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 297
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1942873100,
+      "combo": [
+        2
+      ],
+      "lying": 0,
+      "index": 298
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3067884467,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 299
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2056025462,
+      "combo": [
+        5
+      ],
+      "lying": 0,
+      "index": 300
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3660883400,
+      "combo": [
+        3
+      ],
+      "lying": 1,
+      "index": 301
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2875004797,
+      "combo": [
+        3
+      ],
+      "lying": 0,
+      "index": 302
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1461237451,
+      "combo": [
+        2
+      ],
+      "lying": 1,
+      "index": 303
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3199868747,
+      "combo": [
+        1,
+        3
+      ],
+      "lying": 0,
+      "index": 304
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1357505545,
+      "combo": [
+        2,
+        4
+      ],
+      "lying": 2,
+      "index": 305
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 268009311,
+      "combo": [
+        0,
+        5
+      ],
+      "lying": 0,
+      "index": 306
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2056159618,
+      "combo": [
+        2,
+        3
+      ],
+      "lying": 2,
+      "index": 307
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1050116972,
+      "combo": [
+        2,
+        5
+      ],
+      "lying": 1,
+      "index": 308
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1286989036,
+      "combo": [
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 309
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 823837175,
+      "combo": [
+        0,
+        2,
+        5
+      ],
+      "lying": 0,
+      "index": 310
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3717697975,
+      "combo": [
+        2,
+        3,
+        4
+      ],
+      "lying": 3,
+      "index": 311
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 4212317039,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 312
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 129987118,
+      "combo": [
+        0,
+        1,
+        4
+      ],
+      "lying": 3,
+      "index": 313
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 219468489,
+      "combo": [
+        2,
+        3,
+        5
+      ],
+      "lying": 2,
+      "index": 314
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 4064556054,
+      "combo": [
+        1,
+        2,
+        4
+      ],
+      "lying": 1,
+      "index": 315
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1878670655,
+      "combo": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 316
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 443518249,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 4,
+      "index": 317
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1243128781,
+      "combo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lying": 0,
+      "index": 318
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 911161296,
+      "combo": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 319
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 1411370698,
+      "combo": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "lying": 2,
+      "index": 320
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 321807444,
+      "combo": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "lying": 1,
+      "index": 321
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3002113672,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 322
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2118098726,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 5,
+      "index": 323
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3557618228,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lying": 0,
+      "index": 324
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2354489805,
+      "combo": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 5,
+      "index": 325
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3109560735,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lying": 4,
+      "index": 326
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2378314896,
+      "combo": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 327
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 2011638559,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 328
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 446483293,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 6,
+      "index": 329
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3579891602,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 0,
+      "index": 330
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 3583080528,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 6,
+      "index": 331
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 618861225,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 2,
+      "index": 332
+    },
+    {
+      "group": "fresh",
+      "episode": null,
+      "seed": 709138714,
+      "combo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "lying": 4,
+      "index": 333
+    }
+  ]
+}

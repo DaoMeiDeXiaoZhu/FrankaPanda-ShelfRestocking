@@ -1,0 +1,208 @@
+{
+  "file": "02_双件横倒扶正.mp4",
+  "sha256": "b11701f0e99ec8587376f929f8f89c7faee7e738d7c9f8cdad97a0934610b892",
+  "plan_id": 56,
+  "seed": 1100841379,
+  "upright": [],
+  "lying": [
+    "雪碧",
+    "红牛"
+  ],
+  "prefilled": [
+    "营养快线",
+    "Costa 咖啡"
+  ],
+  "order": [
+    "雪碧",
+    "红牛"
+  ],
+  "duration_s": 24.296,
+  "frames": 609,
+  "fps": 25,
+  "physics_steps": 12148,
+  "verified_replay": true,
+  "views": {
+    "left": "free",
+    "upper_right": "wrist_cam A",
+    "lower_right": "table overhead"
+  },
+  "events": [
+    {
+      "time_s": 0.0,
+      "sku": "雪碧",
+      "phase": "approach"
+    },
+    {
+      "time_s": 1.36,
+      "sku": "雪碧",
+      "phase": "descend"
+    },
+    {
+      "time_s": 2.76,
+      "sku": "雪碧",
+      "phase": "close"
+    },
+    {
+      "time_s": 3.216,
+      "sku": "雪碧",
+      "phase": "lift"
+    },
+    {
+      "time_s": 4.976,
+      "sku": "雪碧",
+      "phase": "pivot"
+    },
+    {
+      "time_s": 6.752,
+      "sku": "雪碧",
+      "phase": "lock"
+    },
+    {
+      "time_s": 7.312,
+      "sku": "雪碧",
+      "phase": "carry"
+    },
+    {
+      "time_s": 10.144,
+      "sku": "雪碧",
+      "phase": "lower"
+    },
+    {
+      "time_s": 11.008,
+      "sku": "雪碧",
+      "phase": "support"
+    },
+    {
+      "time_s": 11.432,
+      "sku": "雪碧",
+      "phase": "release"
+    },
+    {
+      "time_s": 11.672,
+      "sku": "雪碧",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 13.2,
+      "sku": "红牛",
+      "phase": "approach"
+    },
+    {
+      "time_s": 13.92,
+      "sku": "红牛",
+      "phase": "descend"
+    },
+    {
+      "time_s": 15.024,
+      "sku": "红牛",
+      "phase": "close"
+    },
+    {
+      "time_s": 15.48,
+      "sku": "红牛",
+      "phase": "lift"
+    },
+    {
+      "time_s": 17.24,
+      "sku": "红牛",
+      "phase": "pivot"
+    },
+    {
+      "time_s": 17.632,
+      "sku": "红牛",
+      "phase": "lock"
+    },
+    {
+      "time_s": 18.136,
+      "sku": "红牛",
+      "phase": "carry"
+    },
+    {
+      "time_s": 20.696,
+      "sku": "红牛",
+      "phase": "lower"
+    },
+    {
+      "time_s": 21.56,
+      "sku": "红牛",
+      "phase": "support"
+    },
+    {
+      "time_s": 22.04,
+      "sku": "红牛",
+      "phase": "release"
+    },
+    {
+      "time_s": 22.28,
+      "sku": "红牛",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 23.696,
+      "sku": "红牛",
+      "phase": "home"
+    }
+  ],
+  "result": {
+    "seed": 1100841379,
+    "order": [
+      1,
+      3
+    ],
+    "prefilled": [
+      4,
+      5
+    ],
+    "success": true,
+    "phase": "home",
+    "failure": null,
+    "items": [
+      {
+        "name": "drink_sprite",
+        "upright": false,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.221,
+        "pivot_damping": true,
+        "pivot_ticks": 188,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_yykx",
+          "clearance_mm": 143.32
+        },
+        "support_N": 2.588,
+        "slot_error_mm": 3.739
+      },
+      {
+        "name": "drink_redbull",
+        "upright": false,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.388,
+        "pivot_damping": false,
+        "pivot_ticks": 15,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_yykx",
+          "clearance_mm": 71.89
+        },
+        "support_N": 1.677,
+        "slot_error_mm": 1.085
+      }
+    ],
+    "peak_pad_N": 22.59,
+    "max_cmd_rad_s": 1.783,
+    "max_ik_mm": 0.498,
+    "duration_s": 24.296
+  }
+}

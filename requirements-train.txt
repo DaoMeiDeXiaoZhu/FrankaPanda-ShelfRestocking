@@ -1,0 +1,6 @@
+# 仅 V-JEPA 训练与策略推理需要。请按本机驱动预装匹配的 torch 和 torchvision。
+-r requirements.txt
+torch>=2.5
+torchvision>=0.20
+timm==1.0.32
+einops==0.8.2

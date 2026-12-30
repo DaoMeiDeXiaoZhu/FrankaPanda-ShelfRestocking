@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panda Lab · V-JEPA 小样本训练</title>
+<style>
+:root{--bg:#f1f5f7;--card:#fff;--ink:#162933;--muted:#526978;--line:#dce5ea;--a:#047d70;--b:#535bbd;--bad:#a44225;--soft:#e8f4ef;--nav:#122d3a}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;font:14px/1.55 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main,.top{width:min(1200px,94%);margin:auto}header{background:var(--nav);color:white}.top{padding:23px 0 26px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:12px;color:#a8d7cd;letter-spacing:2px;font-weight:700}.time{font-size:13px;color:#c7dfe8}
+h1{font-size:clamp(22px,3vw,31px);margin:11px 0 4px;letter-spacing:-.4px}
+h2,h3,p{margin:0}h2{font-size:19px;font-weight:650}h3{font-size:15px}header p{color:#d4e4ed}.subtitle{margin-top:4px}
+main{padding-bottom:42px}section{margin-top:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;min-width:0}
+.grid2,.grid3{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.muted,small{color:var(--muted)}small{font-size:12px}.tag{display:inline-block;border-radius:6px;font-size:12px;padding:3px 8px;color:var(--muted);background:var(--bg);font-weight:550}.ok{background:var(--soft);color:var(--a)}.warn{color:var(--bad);background:#fff3e9}
+.value{font-size:28px;font-weight:650;letter-spacing:-.6px}.value span{color:var(--muted);font-size:15px;letter-spacing:0;font-weight:450}
+.stats{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:5px 16px}
+.stat{display:flex;justify-content:space-between;align-items:baseline;gap:5px;border-bottom:1px solid var(--line);padding:4px 0;flex-wrap:wrap}
+.stat span{font-size:12px;color:var(--muted)}.stat b{font-weight:600}
+.rule{height:7px;background:#e9eef1;overflow:hidden;border-radius:8px;margin:9px 0}.bar{height:100%;background:var(--accent,var(--a));transition:width .35s}
+small.clock{white-space:nowrap}.accent{color:var(--accent)}.row{display:flex;flex-wrap:wrap;gap:8px 15px;align-items:center}.sp{margin-bottom:11px}
+select{color:var(--ink);background:var(--card);border:1px solid #c9d7df;padding:8px 13px;border-radius:8px;font:inherit}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 17px;color:var(--muted);font-size:13px}
+i{display:inline-block;width:20px;vertical-align:middle;margin:0 6px 3px 0;border-top:3px solid var(--accent)}i.dash{border-top-style:dashed}
+.plot{position:relative;margin-top:10px;min-height:198px}.empty{display:grid;place-items:center;min-height:184px;border-radius:10px;background:var(--bg);color:var(--muted);font-size:13px;text-align:center;padding:12px}
+svg{width:100%;display:block;overflow:visible;touch-action:pan-y}svg text{font:11px system-ui;fill:var(--muted)}svg path{fill:none;stroke-width:2.2;vector-effect:non-scaling-stroke}
+.tip{position:absolute;pointer-events:none;background:#173443f7;color:white;padding:8px 11px;font-size:12px;border-radius:8px;min-width:115px;top:6px}
+svg line{stroke:var(--line)}svg .cursor{stroke:#8498a5;stroke-dasharray:3 3}
+.scroll{overflow:auto;width:100%}table{border-collapse:collapse;width:100%;white-space:nowrap}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 8px;font-size:13px}
+th{background:var(--bg);font-weight:500;color:var(--muted)}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}
+details{margin-top:12px}summary{cursor:pointer;color:var(--muted)}pre{white-space:pre-wrap;word-break:break-word;font-size:12px;max-height:300px;overflow:auto;border-radius:7px;padding:10px;background:var(--bg)}
+code{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:12px}
+.eval{border-bottom:1px solid var(--line);padding:8px 0}.mt{margin-top:12px}.narrow{font-size:13px}.cover{height:38px}
+@media(max-width:950px){.grid3{grid-template-columns:1fr 1fr}.grid3 .prep{grid-column:1/-1}.stats{gap:4px 10px}}
+@media(max-width:725px){.grid2,.grid3{grid-template-columns:1fr}.card{padding:14px}.grid2,.grid3{gap:10px}section{margin-top:15px}.top{padding:17px 0}.time{font-size:12px}select{padding:6px}h2{font-size:17px}th,td{padding:8px 6px}.plot{min-height:175px}header p{font-size:13px}}
+</style></head>
+<body>
+<header><div class="top">
+<div class="flex"><div class="brand">PANDA LAB　/　V-JEPA</div><div class="time" id="sync" role="status">正在读取本机实验…</div></div>
+<h1>8 条与 32 条示范的小样本训练</h1>
+<p>RTX 5090　·　双相机连续帧　·　Flow Matching　·　MuJoCo 全程闭环测试</p>
+</div></header>
+<main>
+<section class="grid3" id="overview"></section>
+<section>
+<div class="flex sp"><h2>训练与留出验证</h2><div class="row">
+<label for="scope">实验</label><select id="scope"><option value="both">两组对照</option><option value="train8">8 条示范</option><option value="train32">32 条示范</option></select>
+<label for="axis">横轴</label><select id="axis"><option value="step">更新步数</option><option value="progress">训练进度</option></select></div></div>
+<div class="legend sp" id="legend"></div>
+<div class="grid2" id="charts"></div>
+<div class="card mt"><div class="flex sp"><h3>最近一次有效记录</h3><small>开度用 0 至 1 的归一化指令表示，横向偏差单位为 mm</small></div><div class="scroll" id="recent"></div>
+<small>每组固定抽取 256 个普通窗口与 128 个接触窗口。末端 XY 是第 12、24、36、48 行关节目标的正运动学平面偏差均值。P95 是该均值在各窗口中的第 95 百分位。</small></div>
+</section>
+<section class="card">
+<div class="flex sp"><h2>MuJoCo 全过程评测</h2><small>从 HOME 开始，按顺序抓放商品，纯模型控制</small></div>
+<div class="grid2" id="evalprogress"></div>
+<p id="layoutProtocol" class="muted narrow mt"></p>
+<div class="scroll mt" id="evalsummary"></div>
+<div id="testsummary"></div>
+<p class="muted narrow mt">场景计数以已完成评测为分母。首件双触后保持仅统计存在有效交接点的场景。整场完成要求按顺序稳放所有商品、预摆货物稳定、持握及扶正复握达标、无掉落和误抓、压力合格并回到起点。</p>
+<div id="itemsummary"></div>
+<details id="showcases"><summary id="caseTitle">逐场结果</summary><div class="scroll mt" id="cases"></div></details>
+</section>
+<section class="card"><h2 class="sp">检查点与训练设置</h2>
+<div class="scroll" id="weights"></div>
+<p class="mt">冻结 V-JEPA 2-AC ViT-g 视觉编码器，使用全局和腕部相机的前一帧与当前帧。预测器和约 5,600 万参数的 FM 动作头均为 8 层、宽 512。使用 4 拍本体与触觉历史、上一条已发送指令，以残差形式预测动作。每 96 毫秒输出 48 行 FP32 指令，每 2 毫秒执行一行。</p>
+<p class="muted narrow mt">这是只读小样本看板，未连接全量训练。进度从本地文件读取，更新可能滞后。模型不接收语言指令，部署不启用接触保护。</p>
+<details><summary>场景划分和已就绪缓存</summary><pre id="split"></pre></details>
+<details><summary>两个实验的实际配置与状态</summary><pre id="config"></pre></details>
+<p class="muted mt"><code>04_训练结果 / FM小样本_20261230</code></p>
+</section>
+</main>
+<script>
+"use strict";
+const get=id=>document.getElementById(id), groups=['train8','train32'];
+const labels={train8:'8 条',train32:'32 条',val:'验证'}, colors={train8:'#047d70',train32:'#535bbd'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const num=x=>typeof x==='number'&&Number.isFinite(x);
+const fmt=(x,n=3)=>num(x)?x.toFixed(n):'—', int=x=>num(x)?x.toLocaleString('zh-CN'):'—';
+const time=x=>x?new Date(x*1000).toLocaleTimeString('zh-CN',{hour12:false}):'—';
+function elapsed(x){
+ if(!num(x))return '—';
+ const t=Math.round(x);
+ return (t>=3600? Math.floor(t/3600)+'h ':'')+Math.floor(t%3600/60)+'m '+t%60+'s';
+}
+function table(head,rows){
+ return '<table><thead><tr>'+head.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function stat(label,x){return '<div class="stat"><span>'+esc(label)+'</span><b>'+esc(x)+'</b></div>'}
+function progress(n,total){
+ const pct=total>0?Math.max(0,Math.min(100,n/total*100)):0;
+ return '<div class="rule"><div class="bar" style="width:'+pct+'%"></div></div>';
+}
+function tag(label,cls=''){return '<span class="tag '+cls+'">'+esc(label)+'</span>'}
+function latest(history,key){
+ for(let i=history.length-1;i>=0;i--)if(num(history[i][key]))return history[i][key];
+ return null;
+}
+function prep(data){
+ const ids=data.split,n=data.ready.length,t=data.unique;
+ const done=k=>ids[k].filter(x=>data.ready.includes(x)).length+' / '+ids[k].length;
+ return '<div class="card prep"><div class="flex"><h3>视觉特征准备</h3>'+tag(t&&n===t?'缓存齐全':n?'提取中':t?'已划分':'等待场景清单',t&&n===t?'ok':'')+
+ '</div><div class="value">'+n+' <span>/ '+t+' 条独立示范</span></div>'+progress(n,t)+
+ '<small>32 条包含首批 8 条，另留出 8 条完整示范</small><div class="stats">'+stat('8 条组',done('train8'))+stat('32 条组',done('train32'))+stat('验证组',done('val'))+stat('缓存',fmt(data.cache_bytes/2**30,2)+' GiB')+'</div></div>';
+}
+function training(data,g){
+ const r=data[g],h=r.history,s=r.status,step=Math.max(latest(h,'step')||0,num(s.step)?s.step:0),total=latest(h,'total')||s.total||s.steps||r.config.steps;
+ const stage=String(s.status||s.phase||'').toLowerCase();
+ const finished=['done','finished','complete','completed'].includes(stage)||step>0&&step>=total;
+ const failed=['failed','error','aborted','stopped'].includes(stage);
+ const badge=failed?tag('记录异常','warn'):finished?tag('已达目标','ok'):h.length?(data.now-r.modified<180?tag('近期有更新','ok'):tag('等待新记录','warn')):stage?tag(stage==='loading'?'载入样本':stage):tag('等待训练');
+ return '<div class="card" style="--accent:'+colors[g]+'"><div class="flex"><h3 class="accent">'+labels[g]+'训练</h3>'+badge+'</div><div class="value">'+int(step)+' <span>/ '+int(total)+' 步</span></div>'+progress(step,total)+
+ '<div class="flex"><small>已用 '+elapsed(latest(h,'elapsed_s')??s.elapsed_s)+'</small><small class="clock">记录 '+time(r.modified)+'</small></div>'+
+ '<div class="stats">'+stat('FM 损失',fmt(latest(h,'fm'),5))+stat('验证关节 °',fmt(latest(h,'val_q_deg')))+stat('接触验证 °',fmt(latest(h,'val_contact_deg')))+stat('峰值显存 GiB',fmt(latest(h,'vram_gib'),2))+'</div></div>';
+}
+const specs=[
+ ['关节平均绝对误差','°',['train_q_deg','val_q_deg']],
+ ['接触阶段关节误差','°',['train_contact_deg','val_contact_deg']],
+ ['末端水平误差','mm',['train_xy_mm','val_xy_mm']],
+ ['接触阶段水平误差','mm',['train_contact_xy_mm','val_contact_xy_mm']],
+ ['夹爪开度指令误差','0 至 1',['train_g','val_g']],
+ ['接触阶段开度误差','0 至 1',['train_contact_g','val_contact_g']],
+ ['FM 训练损失','对数刻度',['fm'],true],
+ ['总训练损失','对数刻度',['loss'],true]
+];
+let data,signature='',resizing;
+function active(){return get('scope').value==='both'?groups:[get('scope').value]}
+function graph(box,spec){
+ const [title,unit,keys,log]=spec;
+ const frac=get('axis').value==='progress',series=[];
+ for (const g of active()){
+  const h=data[g].history;
+  const max=latest(h,'total')||data[g].status.total||data[g].config.steps;
+  for(const [i,key] of keys.entries()){
+   const pts=h.filter(r=>num(r[key])&&num(r.step)&&(!log||r[key]>0)&&(!frac||(r.total||max)>0)).map(r=>[frac?100*r.step/(r.total||max):r.step,r[key]]).sort((a,b)=>a[0]-b[0]);
+   if(pts.length)series.push({pts,color:colors[g],dash:i,label:labels[g]+(i?'验证':'训练')});
+  }
+ }
+ if(!series.length){box.innerHTML='<div class="empty">等待'+(keys.length===2?'误差':'损失')+'记录</div>';return}
+ const w=Math.max(230,Math.floor(box.clientWidth)),H=202,L=63,R=15,T=12,B=30;
+ let hi=-Infinity,lo=Infinity,xmax=1;
+ const fy=y=>log?Math.log10(y):y;
+ for (const s of series)for(const [x,y] of s.pts){hi=Math.max(hi,fy(y));lo=Math.min(lo,fy(y));xmax=Math.max(xmax,x)}
+ if(frac)xmax=100;
+ if(!log)lo=0;
+ if(hi===lo){if(log){hi+=.5;lo-=.5}else hi+=1}
+ const xcoord=x=>L+(w-L-R)*x/xmax,ycoord=y=>T+(H-B-T)*(hi-y)/(hi-lo);
+ let svg='<svg width="'+w+'" height="'+H+'" viewBox="0 0 '+w+' '+H+'" role="img" aria-label="'+esc(title)+'">';
+ for(let i=0;i<=4;i++){
+  const y=lo+(hi-lo)*i/4,Y=ycoord(y);
+  const v=log?Math.pow(10,y):y;
+  const label=v>0&&v<.001?v.toExponential(1):Number(v.toPrecision(3));
+  svg+='<line x1="'+L+'" x2="'+(w-R)+'" y1="'+Y+'" y2="'+Y+'"/><text x="'+(L-8)+'" y="'+(Y+4)+'" text-anchor="end">'+label+'</text>';
+ }
+ const n=Math.min(Math.floor(xmax),w<360?2:4);
+ for(let i=0;i<=n;i++){
+  const val=Math.round(xmax*i/n);
+  svg+='<text x="'+xcoord(val)+'" y="'+(H-9)+'" text-anchor="'+(i===n?'end':i===0?'start':'middle')+'">'+val+(frac?'%':'')+'</text>';
+ }
+ for (const s of series){
+  const p=s.pts.map(([x,y])=>xcoord(x).toFixed(2)+','+ycoord(fy(y)).toFixed(2));
+  const last=p[p.length-1].split(',');
+  svg+='<path stroke="'+s.color+'" '+(s.dash?'stroke-dasharray="6 4"':'')+' d="M'+p.join('L')+'"/>';
+  svg+='<circle fill="'+s.color+'" cx="'+last[0]+'" cy="'+last[1]+'" r="3"/>';
+ }
+ box.innerHTML=svg+'<line class="cursor" x1="0" x2="0" y1="'+T+'" y2="'+(H-B)+'" visibility="hidden"/></svg><div class="tip" hidden></div>';
+ const tip=box.querySelector('.tip'),line=box.querySelector('.cursor');
+ box.onpointermove=e=>{
+  const x=Math.min(w-R,Math.max(L,e.clientX-box.getBoundingClientRect().left));
+  const details=[];
+  for(const s of series){
+   if(x>xcoord(s.pts[s.pts.length-1][0])+6)continue;
+   const q=s.pts.reduce((a,b)=>Math.abs(xcoord(a[0])-x)<Math.abs(xcoord(b[0])-x)?a:b);
+   details.push(s.label+'　'+(frac?q[0].toFixed(1)+'%':q[0]+' 步')+'　'+Number(q[1].toPrecision(5)));
+  }
+  line.setAttribute('x1',x);line.setAttribute('x2',x);line.setAttribute('visibility','visible');
+  tip.hidden=!details.length;tip.innerHTML=details.join('<br>');tip.style.left=Math.max(0,x>0.5*w?x-tip.offsetWidth-9:Math.min(w-tip.offsetWidth,x+10))+'px';
+ };
+ box.onpointerleave=()=>{tip.hidden=true;line.setAttribute('visibility','hidden')};
+}
+function charts(){
+ if(!data)return;
+ get('legend').innerHTML=active().map(g=>['训练','验证'].map((t,i)=>'<span style="--accent:'+colors[g]+'"><i class="'+(i?'dash':'')+'"></i>'+labels[g]+t+'</span>').join('')).join('')+'<small>损失只记录训练值</small>';
+ get('charts').innerHTML=specs.map(([title,u],i)=>'<div class="card"><div class="flex"><h3>'+title+'</h3><small>'+u+'</small></div><div class="plot" id="graph'+i+'"></div></div>').join('');
+ specs.forEach((s,i)=>graph(get('graph'+i),s));
+ const rows=[];
+ for(const g of active())for(const src of ['train','val']){
+  const h=data[g].history.filter(r=>num(r[src+'_q_deg'])),r=h[h.length-1]||{};
+  rows.push([labels[g]+(src==='train'?'训练':'验证'),int(r.step),fmt(r[src+'_q_deg']),fmt(r[src+'_contact_deg']),fmt(r[src+'_xy_mm']),fmt(r[src+'_p95_mm']),fmt(r[src+'_contact_xy_mm']),fmt(r[src+'_contact_p95_mm']),fmt(r[src+'_g'],5),fmt(r[src+'_contact_g'],5)]);
+ }
+ get('recent').innerHTML=table(['指标分组','记录步数','关节 °','接触关节 °','末端 XY','末端 P95','接触 XY','接触 P95','开度','接触开度'],rows)
+}
+function ratio(x,n){return num(x)&&n>0?x+'/'+n+' · '+fmt(100*x/n,1)+'%':'—'}
+function summarize(cases){
+ const xs=cases.map(r=>r.first_xy_mm).filter(num).sort((a,b)=>a-b),n=xs.length;
+ const out={cases:cases.length,first_xy_mm_p50:n?(xs[Math.floor(n/2)]+xs[Math.floor((n-1)/2)])/2:null};
+ for(const key of ['complete','ordered','returned_home','first_dual','first_held_next','first_lift','first_placed','stable_slots','k_drinks']){
+  const v=cases.filter(r=>r[key]!=null);
+  out[key]=v.length?v.reduce((s,r)=>s+Number(r[key]),0):null;
+ }
+ out.items=out.k_drinks;out.first_held_total=cases.filter(r=>r.first_held_next!=null).length;
+ return out;
+}
+function evaluation(){
+ let progressHTML='',summaries=[],details=[],items=[],independent=[];
+ const protocol=data.test||{test:[],seen:[],unseen:[]};
+ const subsets={train8:'训练布局',train32:'训练布局',val:'选权验证',test:'独立测试',test_seen:'同组合新位姿',test_unseen:'未见组合'};
+ function seen(c){
+  if(typeof c.combination_seen==='boolean')return c.combination_seen;
+  if(protocol.seen.includes(c.plan_id))return true;
+  if(protocol.unseen.includes(c.plan_id))return false;
+  return null;
+ }
+ get('layoutProtocol').textContent='验证组 '+data.split.val.length+' 场用于选择检查点。'+(protocol.test.length?'独立测试 '+protocol.test.length+' 场只做闭环评测，未计入训练和缓存。':'');
+ const yes=x=>x==null?'—':x?'是':'否';
+ for(const g of groups){
+  const {progress:p,cases:cs,summary}=data[g].evaluation;
+  const key=p.status==='done'?'已完成':p.status==='failed'?'异常':p.status==='running'?'评测中':'等待评测';
+  const done=p.done??cs.length,total=p.total??(data.split[g].length+data.split.val.length+protocol.test.length);
+  progressHTML+='<div style="--accent:'+colors[g]+'"><div class="flex"><b class="accent">'+labels[g]+'模型</b>'+tag(key,p.status==='failed'?'warn':p.status?'ok':'')+'</div>'+
+   progress(p.blocks_total?p.blocks_done||0:done,p.blocks_total||total)+'<small>场景 '+int(done)+' / '+int(total)+(p.blocks_total?'　动作块 '+int(p.blocks_done)+' / '+int(p.blocks_total):'')+'　用时 '+elapsed(p.elapsed_s)+'</small></div>';
+  for(const part of [g,'val','test','test_seen','test_unseen']){
+   const subgroup=part==='test_seen'||part==='test_unseen';
+   const set=cs.filter(c=>subgroup?c.set==='test'&&seen(c)===(part==='test_seen'):c.set===part);
+   const s=summary[part]||summarize(set);
+   if(!s.cases)continue;
+   const groupLabel=labels[g]+' · '+subsets[part];
+   const row=[groupLabel,ratio(s.complete,s.cases),ratio(s.first_dual,s.cases),ratio(s.first_held_next,s.first_held_total),ratio(s.first_lift,s.cases),ratio(s.first_placed,s.cases),ratio(s.stable_slots,s.items),ratio(s.ordered,s.cases),ratio(s.returned_home,s.cases),fmt(s.first_xy_mm_p50,2)];
+   if(subgroup){independent.push(row);continue}
+   summaries.push(row);
+   if(num(s.item_dual))items.push([groupLabel,ratio(s.item_dual,s.items),ratio(s.item_lift,s.items),ratio(s.item_upright_held,s.items),ratio(s.lying_lift,s.lying_total),ratio(s.lying_regrip_proxy,s.lying_total),int(s.dropped),ratio(s.stable_slots,s.items)]);
+   for (const r of set)details.push([labels[g],part==='test'&&seen(r)!==null?'独立 · '+subsets[seen(r)?'test_seen':'test_unseen']:subsets[part],r.plan_id,r.k_drinks,r.n_lying,yes(r.complete),yes(r.first_dual),yes(r.first_held_next),yes(r.first_lift),r.stable_slots,yes(r.ordered),yes(r.returned_home),fmt(r.first_xy_mm,2),r.steps,r.reason||'—']);
+  }
+ }
+ get('evalprogress').innerHTML=progressHTML;
+ const columns=['模型与布局','整场完成','首件双触','下一拍保持','首件抬升','首件上架','稳放件数','顺序正确','回 HOME','首件 XY 中位 mm'];
+ get('evalsummary').innerHTML=summaries.length?table(columns,summaries):'<p class="muted">等待第一场闭环评测结果。离线动作误差与整场成功率分别统计。</p>';
+ get('testsummary').innerHTML=independent.length?'<h3 class="mt">独立测试按商品组合划分</h3><div class="scroll mt">'+table(columns,independent)+'</div><small>同组合新位姿与未见组合为独立测试的两个子集，逐场统计只计一次。</small>':'';
+ get('itemsummary').innerHTML=items.length?'<h3 class="mt">按商品计数</h3><div class="scroll mt">'+table(['模型与布局','双触','抬起','直立持握','横倒抬起','横倒复握证据','掉落数','稳放'],items)+'</div><small>横倒复握依据直立持握时指尖压力再次升高推断。横倒两列只统计初始横倒的物品。</small>':'';
+ get('caseTitle').textContent='逐场结果 · '+details.length+' 场';
+ get('cases').innerHTML=table(['模型','布局','编号','件数','横倒','完成','双触','保持','抬起','上架件数','顺序','回 HOME','XY mm','决策步','结束原因'],details);
+}
+function all(){
+ get('overview').innerHTML=prep(data)+groups.map(g=>training(data,g)).join('');
+ charts();evaluation();
+ const rows=[];
+ for(const g of groups){
+  const h=data[g].history;
+  for(const key of ['best','latest']){
+   const f=data[g].checkpoints[key];
+   rows.push([labels[g],key+'.pt',f.bytes?fmt(f.bytes/2**20,1)+' MiB':'待保存',time(f.mtime),key==='best'?int(latest(h,'best_step')):'—',key==='best'?fmt(latest(h,'best_score')):'—',latest(h,'lr')?.toExponential(3)||'—','05_检查点/'+data.experiment+'/'+g+'/']);
+  }
+ }
+ get('weights').innerHTML=table(['模型','检查点','文件大小','修改时间','最佳步数','最佳验证分','当前学习率','保存目录'],rows);
+ get('split').textContent=JSON.stringify({split:data.split,ready:data.ready,independentTest:data.test},null,1);
+ get('config').textContent=JSON.stringify(Object.fromEntries(groups.map(g=>[g,{config:data[g].config,status:data[g].status}])),null,2);
+}
+async function update(){
+ try {
+  const response=await fetch('/api/status',{cache:'no-store',signal:AbortSignal.timeout(5000)});
+  if(!response.ok)throw Error();
+  data=await response.json();
+  const sig=JSON.stringify({...data,now:Math.floor(data.now/60)});
+  if(sig!==signature){all();signature=sig}
+  get('sync').textContent='本机数据　'+time(data.now)+'　·　每 5 秒刷新';
+ }catch(e){
+  get('sync').textContent='连接中断，5 秒后重试';
+  console.warn(e);
+ }finally{setTimeout(update,5000)}
+}
+get('axis').onchange=get('scope').onchange=charts;
+window.addEventListener('resize',()=>{clearTimeout(resizing);resizing=setTimeout(charts,150)});
+update();
+</script></body></html>

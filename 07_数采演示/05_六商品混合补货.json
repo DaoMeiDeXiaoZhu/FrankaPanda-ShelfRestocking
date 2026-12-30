@@ -1,0 +1,483 @@
+{
+  "file": "05_六商品混合补货.mp4",
+  "sha256": "73bc95298dfdb1fa3ce046ed78030bd6f4a6ab20e86c8ee3bedb4aca1e40864a",
+  "plan_id": 14,
+  "seed": 1013571197,
+  "upright": [
+    "可口可乐",
+    "雪碧",
+    "红牛"
+  ],
+  "lying": [
+    "脉动",
+    "营养快线",
+    "Costa 咖啡"
+  ],
+  "prefilled": [],
+  "order": [
+    "可口可乐",
+    "雪碧",
+    "红牛",
+    "脉动",
+    "营养快线",
+    "Costa 咖啡"
+  ],
+  "duration_s": 65.528,
+  "frames": 1640,
+  "fps": 25,
+  "physics_steps": 32764,
+  "verified_replay": true,
+  "views": {
+    "left": "free",
+    "upper_right": "wrist_cam A",
+    "lower_right": "table overhead"
+  },
+  "events": [
+    {
+      "time_s": 0.0,
+      "sku": "可口可乐",
+      "phase": "approach"
+    },
+    {
+      "time_s": 0.72,
+      "sku": "可口可乐",
+      "phase": "descend"
+    },
+    {
+      "time_s": 1.824,
+      "sku": "可口可乐",
+      "phase": "close"
+    },
+    {
+      "time_s": 2.48,
+      "sku": "可口可乐",
+      "phase": "lift"
+    },
+    {
+      "time_s": 3.76,
+      "sku": "可口可乐",
+      "phase": "carry"
+    },
+    {
+      "time_s": 6.32,
+      "sku": "可口可乐",
+      "phase": "lower"
+    },
+    {
+      "time_s": 7.184,
+      "sku": "可口可乐",
+      "phase": "support"
+    },
+    {
+      "time_s": 7.616,
+      "sku": "可口可乐",
+      "phase": "release"
+    },
+    {
+      "time_s": 7.856,
+      "sku": "可口可乐",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 9.664,
+      "sku": "雪碧",
+      "phase": "approach"
+    },
+    {
+      "time_s": 10.384,
+      "sku": "雪碧",
+      "phase": "descend"
+    },
+    {
+      "time_s": 11.488,
+      "sku": "雪碧",
+      "phase": "close"
+    },
+    {
+      "time_s": 12.136,
+      "sku": "雪碧",
+      "phase": "lift"
+    },
+    {
+      "time_s": 13.416,
+      "sku": "雪碧",
+      "phase": "carry"
+    },
+    {
+      "time_s": 15.976,
+      "sku": "雪碧",
+      "phase": "lower"
+    },
+    {
+      "time_s": 16.84,
+      "sku": "雪碧",
+      "phase": "support"
+    },
+    {
+      "time_s": 17.296,
+      "sku": "雪碧",
+      "phase": "release"
+    },
+    {
+      "time_s": 17.536,
+      "sku": "雪碧",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 19.072,
+      "sku": "红牛",
+      "phase": "approach"
+    },
+    {
+      "time_s": 19.84,
+      "sku": "红牛",
+      "phase": "descend"
+    },
+    {
+      "time_s": 20.944,
+      "sku": "红牛",
+      "phase": "close"
+    },
+    {
+      "time_s": 21.608,
+      "sku": "红牛",
+      "phase": "lift"
+    },
+    {
+      "time_s": 22.888,
+      "sku": "红牛",
+      "phase": "carry"
+    },
+    {
+      "time_s": 25.448,
+      "sku": "红牛",
+      "phase": "lower"
+    },
+    {
+      "time_s": 26.312,
+      "sku": "红牛",
+      "phase": "support"
+    },
+    {
+      "time_s": 26.744,
+      "sku": "红牛",
+      "phase": "release"
+    },
+    {
+      "time_s": 26.984,
+      "sku": "红牛",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 28.408,
+      "sku": "脉动",
+      "phase": "approach"
+    },
+    {
+      "time_s": 29.4,
+      "sku": "脉动",
+      "phase": "descend"
+    },
+    {
+      "time_s": 30.96,
+      "sku": "脉动",
+      "phase": "close"
+    },
+    {
+      "time_s": 31.752,
+      "sku": "脉动",
+      "phase": "lift"
+    },
+    {
+      "time_s": 34.392,
+      "sku": "脉动",
+      "phase": "pivot"
+    },
+    {
+      "time_s": 34.784,
+      "sku": "脉动",
+      "phase": "lock"
+    },
+    {
+      "time_s": 35.208,
+      "sku": "脉动",
+      "phase": "carry"
+    },
+    {
+      "time_s": 37.768,
+      "sku": "脉动",
+      "phase": "lower"
+    },
+    {
+      "time_s": 38.632,
+      "sku": "脉动",
+      "phase": "support"
+    },
+    {
+      "time_s": 39.064,
+      "sku": "脉动",
+      "phase": "release"
+    },
+    {
+      "time_s": 39.304,
+      "sku": "脉动",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 40.696,
+      "sku": "营养快线",
+      "phase": "approach"
+    },
+    {
+      "time_s": 41.952,
+      "sku": "营养快线",
+      "phase": "descend"
+    },
+    {
+      "time_s": 43.4,
+      "sku": "营养快线",
+      "phase": "close"
+    },
+    {
+      "time_s": 44.304,
+      "sku": "营养快线",
+      "phase": "lift"
+    },
+    {
+      "time_s": 46.064,
+      "sku": "营养快线",
+      "phase": "pivot"
+    },
+    {
+      "time_s": 46.76,
+      "sku": "营养快线",
+      "phase": "lock"
+    },
+    {
+      "time_s": 47.232,
+      "sku": "营养快线",
+      "phase": "carry"
+    },
+    {
+      "time_s": 49.792,
+      "sku": "营养快线",
+      "phase": "lower"
+    },
+    {
+      "time_s": 50.656,
+      "sku": "营养快线",
+      "phase": "support"
+    },
+    {
+      "time_s": 51.088,
+      "sku": "营养快线",
+      "phase": "release"
+    },
+    {
+      "time_s": 51.328,
+      "sku": "营养快线",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 52.848,
+      "sku": "Costa 咖啡",
+      "phase": "approach"
+    },
+    {
+      "time_s": 54.344,
+      "sku": "Costa 咖啡",
+      "phase": "descend"
+    },
+    {
+      "time_s": 55.448,
+      "sku": "Costa 咖啡",
+      "phase": "close"
+    },
+    {
+      "time_s": 56.28,
+      "sku": "Costa 咖啡",
+      "phase": "lift"
+    },
+    {
+      "time_s": 58.04,
+      "sku": "Costa 咖啡",
+      "phase": "pivot"
+    },
+    {
+      "time_s": 58.432,
+      "sku": "Costa 咖啡",
+      "phase": "lock"
+    },
+    {
+      "time_s": 58.856,
+      "sku": "Costa 咖啡",
+      "phase": "carry"
+    },
+    {
+      "time_s": 61.416,
+      "sku": "Costa 咖啡",
+      "phase": "lower"
+    },
+    {
+      "time_s": 62.28,
+      "sku": "Costa 咖啡",
+      "phase": "support"
+    },
+    {
+      "time_s": 62.72,
+      "sku": "Costa 咖啡",
+      "phase": "release"
+    },
+    {
+      "time_s": 62.96,
+      "sku": "Costa 咖啡",
+      "phase": "withdraw"
+    },
+    {
+      "time_s": 64.928,
+      "sku": "Costa 咖啡",
+      "phase": "home"
+    }
+  ],
+  "result": {
+    "seed": 1013571197,
+    "order": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      5
+    ],
+    "prefilled": [],
+    "success": true,
+    "phase": "home",
+    "failure": null,
+    "items": [
+      {
+        "name": "drink_cola",
+        "upright": true,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.336,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_yykx",
+          "clearance_mm": 163.2
+        },
+        "support_N": 2.244,
+        "slot_error_mm": 0.407
+      },
+      {
+        "name": "drink_sprite",
+        "upright": true,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.347,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_cola",
+          "clearance_mm": 72.14
+        },
+        "support_N": 1.832,
+        "slot_error_mm": 1.642
+      },
+      {
+        "name": "drink_redbull",
+        "upright": true,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.383,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_sprite",
+          "clearance_mm": 223.37
+        },
+        "support_N": 2.499,
+        "slot_error_mm": 1.375
+      },
+      {
+        "name": "drink_mizone",
+        "upright": false,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.149,
+        "pivot_damping": false,
+        "pivot_ticks": 15,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_sprite",
+          "clearance_mm": 47.27
+        },
+        "support_N": 2.519,
+        "slot_error_mm": 0.714
+      },
+      {
+        "name": "drink_yykx",
+        "upright": false,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.513,
+        "pivot_damping": false,
+        "pivot_ticks": 53,
+        "route": {
+          "power": 2,
+          "crest_m": 0.48,
+          "limiting": "drink_redbull",
+          "clearance_mm": 72.32
+        },
+        "support_N": 2.352,
+        "slot_error_mm": 2.768
+      },
+      {
+        "name": "drink_costa",
+        "upright": false,
+        "approach": {
+          "yaw_delta_deg": 0,
+          "clearance_mm": 12.0,
+          "nominal_clearance_mm": 12.0,
+          "limiting_body": null
+        },
+        "aim_mm": 0.363,
+        "pivot_damping": false,
+        "pivot_ticks": 15,
+        "route": {
+          "power": 1,
+          "crest_m": 0.48,
+          "limiting": "drink_yykx",
+          "clearance_mm": 73.56
+        },
+        "support_N": 2.347,
+        "slot_error_mm": 0.187
+      }
+    ],
+    "peak_pad_N": 30.08,
+    "max_cmd_rad_s": 1.797,
+    "max_ik_mm": 0.499,
+    "duration_s": 65.528
+  }
+}

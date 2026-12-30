@@ -1,0 +1,933 @@
+{
+  "scope": "10 个开发案例，原型最终版本，无重抽。非独立验收。",
+  "summary": {
+    "cases": 10,
+    "passed": 10,
+    "items": 35,
+    "upright": 18,
+    "max_aim_mm": 0.607,
+    "max_ik_mm": 0.5,
+    "max_cmd_rad_s": 1.795,
+    "max_touch_N": 39.092,
+    "max_slot_error_mm": 10.754
+  },
+  "cases": [
+    {
+      "case": "palm_a",
+      "seed": 422271150,
+      "order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "prefilled": [
+        3,
+        5
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 30,
+            "clearance_mm": 9.8284,
+            "nominal_clearance_mm": -31.7023,
+            "limiting_body": "drink_mizone"
+          },
+          "aim_mm": 0.329,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_mizone",
+            "clearance_mm": 93.58
+          },
+          "support_N": 3.122,
+          "slot_error_mm": 0.14
+        },
+        {
+          "name": "drink_sprite",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.348,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_cola",
+            "clearance_mm": 68.93
+          },
+          "support_N": 1.623,
+          "slot_error_mm": 0.857
+        },
+        {
+          "name": "drink_mizone",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.186,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 18.7
+          },
+          "support_N": 2.144,
+          "slot_error_mm": 10.754
+        },
+        {
+          "name": "drink_yykx",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.183,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_costa",
+            "clearance_mm": 69.31
+          },
+          "support_N": 1.186,
+          "slot_error_mm": 2.056
+        }
+      ],
+      "peak_pad_N": 13.34,
+      "max_cmd_rad_s": 1.781,
+      "max_ik_mm": 0.498,
+      "duration_s": 38.92
+    },
+    {
+      "case": "palm_b",
+      "seed": 3796892212,
+      "order": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "prefilled": [
+        4
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": -35,
+            "clearance_mm": 7.6578,
+            "nominal_clearance_mm": -29.9728,
+            "limiting_body": "drink_costa"
+          },
+          "aim_mm": 0.328,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_costa",
+            "clearance_mm": 130.86
+          },
+          "support_N": 2.943,
+          "slot_error_mm": 0.728
+        },
+        {
+          "name": "drink_sprite",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.53,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_cola",
+            "clearance_mm": 73.16
+          },
+          "support_N": 1.265,
+          "slot_error_mm": 1.76
+        },
+        {
+          "name": "drink_redbull",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.357,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 71.91
+          },
+          "support_N": 1.451,
+          "slot_error_mm": 0.381
+        },
+        {
+          "name": "drink_costa",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.242,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 74.79
+          },
+          "support_N": 1.946,
+          "slot_error_mm": 1.473
+        }
+      ],
+      "peak_pad_N": 13.702,
+      "max_cmd_rad_s": 1.782,
+      "max_ik_mm": 0.5,
+      "duration_s": 39.456
+    },
+    {
+      "case": "stock",
+      "seed": 1777871,
+      "order": [
+        0,
+        5,
+        1
+      ],
+      "prefilled": [
+        2,
+        4
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.342,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_costa",
+            "clearance_mm": 125.85
+          },
+          "support_N": 1.791,
+          "slot_error_mm": 0.231
+        },
+        {
+          "name": "drink_costa",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.536,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 75.55
+          },
+          "support_N": 1.877,
+          "slot_error_mm": 0.88
+        },
+        {
+          "name": "drink_sprite",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.607,
+          "pivot_damping": true,
+          "pivot_ticks": 251,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_mizone",
+            "clearance_mm": 69.1
+          },
+          "support_N": 1.937,
+          "slot_error_mm": 6.762
+        }
+      ],
+      "peak_pad_N": 20.516,
+      "max_cmd_rad_s": 1.782,
+      "max_ik_mm": 0.497,
+      "duration_s": 33.296
+    },
+    {
+      "case": "cross",
+      "seed": 4050139,
+      "order": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "prefilled": [
+        1,
+        4
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.404,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_sprite",
+            "clearance_mm": 57.51
+          },
+          "support_N": 1.988,
+          "slot_error_mm": 5.249
+        },
+        {
+          "name": "drink_mizone",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.324,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_sprite",
+            "clearance_mm": 69.06
+          },
+          "support_N": 1.672,
+          "slot_error_mm": 0.669
+        },
+        {
+          "name": "drink_redbull",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.319,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_mizone",
+            "clearance_mm": 27.84
+          },
+          "support_N": 1.853,
+          "slot_error_mm": 3.912
+        },
+        {
+          "name": "drink_costa",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.38,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 74.69
+          },
+          "support_N": 3.313,
+          "slot_error_mm": 5.376
+        }
+      ],
+      "peak_pad_N": 39.092,
+      "max_cmd_rad_s": 1.787,
+      "max_ik_mm": 0.498,
+      "duration_s": 46.416
+    },
+    {
+      "case": "mixed",
+      "seed": 709138714,
+      "order": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        5
+      ],
+      "prefilled": [],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_redbull",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.552,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 108.56
+          },
+          "support_N": 2.265,
+          "slot_error_mm": 0.44
+        },
+        {
+          "name": "drink_yykx",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.186,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_redbull",
+            "clearance_mm": 71.91
+          },
+          "support_N": 1.969,
+          "slot_error_mm": 4.539
+        },
+        {
+          "name": "drink_cola",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.365,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_costa",
+            "clearance_mm": 183.57
+          },
+          "support_N": 3.415,
+          "slot_error_mm": 3.327
+        },
+        {
+          "name": "drink_sprite",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.404,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_cola",
+            "clearance_mm": 69.97
+          },
+          "support_N": 1.648,
+          "slot_error_mm": 5.453
+        },
+        {
+          "name": "drink_mizone",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.334,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_redbull",
+            "clearance_mm": 26.75
+          },
+          "support_N": 1.398,
+          "slot_error_mm": 0.533
+        },
+        {
+          "name": "drink_costa",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.421,
+          "pivot_damping": false,
+          "pivot_ticks": 17,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 74.41
+          },
+          "support_N": 1.905,
+          "slot_error_mm": 0.408
+        }
+      ],
+      "peak_pad_N": 22.201,
+      "max_cmd_rad_s": 1.795,
+      "max_ik_mm": 0.499,
+      "duration_s": 67.28
+    },
+    {
+      "case": "six",
+      "seed": 7901492,
+      "order": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "prefilled": [],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.344,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 93.36
+          },
+          "support_N": 2.06,
+          "slot_error_mm": 1.404
+        },
+        {
+          "name": "drink_sprite",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.343,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_cola",
+            "clearance_mm": 71.72
+          },
+          "support_N": 2.526,
+          "slot_error_mm": 0.654
+        },
+        {
+          "name": "drink_yykx",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.194,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_redbull",
+            "clearance_mm": 156.05
+          },
+          "support_N": 1.556,
+          "slot_error_mm": 8.043
+        },
+        {
+          "name": "drink_mizone",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.594,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_sprite",
+            "clearance_mm": 69.42
+          },
+          "support_N": 1.833,
+          "slot_error_mm": 1.758
+        },
+        {
+          "name": "drink_redbull",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.603,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 66.08
+          },
+          "support_N": 2.414,
+          "slot_error_mm": 0.925
+        },
+        {
+          "name": "drink_costa",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.516,
+          "pivot_damping": false,
+          "pivot_ticks": 27,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 80.14
+          },
+          "support_N": 1.802,
+          "slot_error_mm": 1.271
+        }
+      ],
+      "peak_pad_N": 31.206,
+      "max_cmd_rad_s": 1.782,
+      "max_ik_mm": 0.499,
+      "duration_s": 62.784
+    },
+    {
+      "case": "can",
+      "seed": 1761285972,
+      "order": [
+        3,
+        0,
+        5
+      ],
+      "prefilled": [
+        4
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_redbull",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.367,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 39.39
+          },
+          "support_N": 2.805,
+          "slot_error_mm": 0.849
+        },
+        {
+          "name": "drink_cola",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.602,
+          "pivot_damping": true,
+          "pivot_ticks": 364,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_redbull",
+            "clearance_mm": 373.26
+          },
+          "support_N": 1.251,
+          "slot_error_mm": 0.962
+        },
+        {
+          "name": "drink_costa",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.236,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_yykx",
+            "clearance_mm": 74.79
+          },
+          "support_N": 2.154,
+          "slot_error_mm": 1.421
+        }
+      ],
+      "peak_pad_N": 22.597,
+      "max_cmd_rad_s": 1.774,
+      "max_ik_mm": 0.5,
+      "duration_s": 35.496
+    },
+    {
+      "case": "redbull",
+      "seed": 3824606314,
+      "order": [
+        0,
+        1,
+        3
+      ],
+      "prefilled": [],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_cola",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.365,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_sprite",
+            "clearance_mm": 676.47
+          },
+          "support_N": 1.821,
+          "slot_error_mm": 2.692
+        },
+        {
+          "name": "drink_sprite",
+          "upright": true,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.559,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_cola",
+            "clearance_mm": 70.96
+          },
+          "support_N": 1.899,
+          "slot_error_mm": 1.543
+        },
+        {
+          "name": "drink_redbull",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null,
+            "reversed": true
+          },
+          "aim_mm": 0.36,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_sprite",
+            "clearance_mm": 223.37
+          },
+          "support_N": 2.357,
+          "slot_error_mm": 1.897
+        }
+      ],
+      "peak_pad_N": 19.311,
+      "max_cmd_rad_s": 1.782,
+      "max_ik_mm": 0.5,
+      "duration_s": 31.424
+    },
+    {
+      "case": "cap",
+      "seed": 404622,
+      "order": [
+        4
+      ],
+      "prefilled": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_yykx",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.343,
+          "pivot_damping": false,
+          "pivot_ticks": 15,
+          "route": {
+            "power": 1,
+            "crest_m": 0.48,
+            "limiting": "drink_mizone",
+            "clearance_mm": 218.2
+          },
+          "support_N": 1.598,
+          "slot_error_mm": 3.799
+        }
+      ],
+      "peak_pad_N": 24.668,
+      "max_cmd_rad_s": 1.778,
+      "max_ik_mm": 0.5,
+      "duration_s": 12.056
+    },
+    {
+      "case": "bottle",
+      "seed": 202822,
+      "order": [
+        2
+      ],
+      "prefilled": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "success": true,
+      "phase": "home",
+      "failure": null,
+      "items": [
+        {
+          "name": "drink_mizone",
+          "upright": false,
+          "approach": {
+            "yaw_delta_deg": 0,
+            "clearance_mm": 12.0,
+            "nominal_clearance_mm": 12.0,
+            "limiting_body": null
+          },
+          "aim_mm": 0.604,
+          "pivot_damping": false,
+          "pivot_ticks": 43,
+          "route": {
+            "power": 2,
+            "crest_m": 0.48,
+            "limiting": "drink_redbull",
+            "clearance_mm": 70.09
+          },
+          "support_N": 1.929,
+          "slot_error_mm": 0.5
+        }
+      ],
+      "peak_pad_N": 18.544,
+      "max_cmd_rad_s": 1.767,
+      "max_ik_mm": 0.496,
+      "duration_s": 11.504
+    }
+  ]
+}

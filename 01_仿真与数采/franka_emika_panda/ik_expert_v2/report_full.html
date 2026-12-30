@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panda · 抓放质检与物理回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#102d36;font:15px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1250px;padding:36px 22px;margin:auto}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-1px;margin:4px 0}h2{font-size:18px;margin:0 0 12px}
+a{color:#086863;text-decoration:none}a:hover{text-decoration:underline}small,p{color:#53666c}p{margin:0 0 18px}.kicker{letter-spacing:2px;font-weight:700;color:#146a68}
+.cards,.two{display:grid;gap:14px;grid-template-columns:repeat(4,1fr);margin:17px 0}.two{grid-template-columns:1.4fr 1fr}
+article,.cards div{border:1px solid #dae4e5;background:#fff;border-radius:15px;padding:18px;min-width:0}.cards div:first-child{background:#064f50;color:white}.cards b{display:block;font-size:29px}
+table{border-collapse:collapse;text-align:left;width:100%;font-size:14px;white-space:nowrap}td,th{padding:9px 10px;border-bottom:1px solid #e5ecec}th{color:#53666c;background:#f6f8f8}
+tr:last-child td{border:0}tbody tr:hover{background:#f4fafa}.scroll{overflow:auto}.bar{height:9px;border-radius:5px;background:#edf1f2;margin:4px 0 12px}.bar i{display:block;height:100%;background:#d18439;border-radius:5px}
+input,select,button{padding:8px 10px;border:1px solid #cedddd;border-radius:8px;color:inherit;font:inherit;background:white;max-width:100%}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}.line{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}.grow{flex-grow:1}.right{float:right}.ok{color:#057366}.fail{color:#b64a21;font-weight:600}footer{margin-top:16px}
+@media(max-width:850px){.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.cards div,article{padding:12px}main{padding:20px 12px}.cards b{font-size:23px}}
+</style><main>
+<div class=kicker>MUJOCO · PANDA IK V2 · 腕部 A　/　2026.12.30</div>
+<h1>六商品抓放质检与物理回放</h1>
+<p>从计划种子重建布局，逐步发送录制的 2 ms 指令。以下统计衡量示范的可复现性。未运行策略网络或训练。</p>
+<div class=cards id=cards></div>
+<div class=two><article><h2>按商品数量查看表现</h2><div class=scroll><table><thead><tr><th>件数</th><th>专家首轮</th><th>采齐</th><th>严格回放</th><th>完整动作块</th></tr></thead><tbody id=groups></tbody></table></div></article>
+<article><h2>专家首轮失败原因</h2><div id=causes></div><small>同一布局重新规划。柱长表示该原因占首轮失败总数的比例。</small></article></div>
+<article><h2>逐场记录</h2>
+<div class=line><input id=search type=search placeholder="编号、种子或商品名称" aria-label="查找场景"><select id=count aria-label="件数"><option value="">全部件数</option></select>
+<select id=status aria-label="筛选"><option value="all">全部场景</option><option value="new">本次新增</option><option value="pilot">原试采</option><option value="retry">专家重试</option><option value="flags">沉降跨界</option><option value="failed">回放未通过</option></select>
+<select id=sort aria-label="排序"><option value="0">按编号排列</option><option value="6">货位偏差从大到小</option><option value="7">指垫峰值从高到低</option><option value="12">重试次数从多到少</option></select><div class=grow></div><small id=total></small></div>
+<p>↓ 表示初始横倒。误差取全场最大水平货位偏差。双路链接指向原始采集视频。</p>
+<div class=scroll><table><thead><tr><th>编号</th><th>抓取顺序</th><th>首轮</th><th>严格回放</th><th>误差 mm</th><th>峰值 N</th><th>时长 s</th><th>视频</th></tr></thead><tbody id=cases></tbody></table></div>
+<div class=line><button id=prev>上一页</button><span id=page></span><button id=next>下一页</button><span class=grow></span><a href="逐件质检.csv">逐件 CSV</a><a href="首轮失败与重试.csv">重试 CSV</a><a href="replay/cases.csv">回放 CSV</a></div></article>
+<footer><small>末帧货位水平误差 ≤ 20 mm，高度误差 ≤ 5 mm，复握末帧竖直分量 ≥ 0.99，搬运全程 &gt; 0.95。严格回放同时检查顺序、双指持稳、货架上的预摆商品、收臂和有效尾段。沉降跨界记录计划与沉降后几何的细微差异。</small></footer>
+</main>
+<script>
+const rows=__DATA__,s=__STATS__,get=id=>document.getElementById(id),fmt=x=>x.toLocaleString('en-US');
+get('cards').innerHTML=[['严格回放 · '+fmt(s.full)+' 场',s.rate],['质检通过 · 场',fmt(s.count)],['实际覆盖 · 种',s.covered+' / 728'],['水平误差 P95',s.p95+' mm']].map(([title,n])=>'<div>'+title+'<b>'+n+'</b></div>').join('');
+get('groups').innerHTML=s.groups.map(a=>'<tr>'+a.map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('');
+const failed=s.causes.reduce((v,p)=>v+p[1],0);
+get('causes').innerHTML=s.causes.map(([label,v])=>'<div>'+label+'<b class=right>'+v+' 场</b></div><div class=bar><i style="width:'+v*100/failed+'%"></i></div>').join('');
+for(let i=1;i<=6;i++)get('count').add(new Option(i+' 件',i));
+let num=0,limit=18;
+function render(){
+let query=get('search').value.trim().toLowerCase(),status=get('status').value,k=get('count').value,sort=Number(get('sort').value);
+let filtered=rows.filter(r=>(!k||r[1]==k)&&(!query||String(r[0])===query||String(r[9])===query||r[3].toLowerCase().includes(query))&&({all:true,new:!r[11],pilot:r[11],retry:r[12]>0,flags:r[13].length>0,failed:!r[5]})[status]);
+if(sort)filtered.sort((a,b)=>b[sort]-a[sort]);
+get('total').textContent=fmt(filtered.length)+' 场';let pages=Math.max(1,Math.ceil(filtered.length/limit));num=Math.max(0,Math.min(pages-1,num));
+get('prev').disabled=!num;get('next').disabled=num+1>=pages;get('page').textContent=(num+1)+' / '+pages;
+get('cases').innerHTML=filtered.slice(num*limit,(num+1)*limit).map(r=>{
+let p='__LINK__'+r[8]+'/';
+return '<tr><td>'+r[0]+'</td><td>'+r[3]+'</td><td>'+(r[4]||'通过')+'</td><td class="'+(r[5]?'ok':'fail')+'">'+(r[5]?'通过':'复查')+'</td><td>'+r[6].toFixed(2)+'</td><td>'+r[7].toFixed(2)+'</td><td>'+r[10].toFixed(2)+'</td><td><a href="'+p+'global_cam.mp4">全局</a> · <a href="'+p+'wrist_cam.mp4">腕部</a></td></tr>'}).join('')||'<tr><td colspan="8">没有符合条件的场景</td></tr>';
+}
+for(let id of ['search','count','status','sort'])get(id).oninput=()=>{num=0;render()};
+get('prev').onclick=()=>{num--;render()};get('next').onclick=()=>{num++;render()};render();
+</script></html>
